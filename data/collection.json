@@ -1,0 +1,865 @@
+{
+  "repo": "awesome-happywan-videos",
+  "project": "sunomv",
+  "kind": "video",
+  "title": "Awesome HappyWan Videos",
+  "titleZh": "HappyWan 视频作品精选",
+  "description": "A curated collection of videos made with HappyWan (Alibaba's 45-second, up-to-70-reference video model) and shared on X — one-take long shots, short films, anime, music and dance, multilingual dialogue, multi-reference workflows and same-prompt model comparisons — with original files, creator credits and verbatim public prompts. To turn your own song into a music video with HappyWan, open SunoMV.",
+  "descriptionZh": "收集 X 上用 HappyWan（阿里的 45 秒直出、最多 70 路参考的视频模型）做出的视频作品：一镜到底长镜头、短片、动画、音乐与舞蹈、多语言对白、多参考工作流，以及同提示词的模型对比；附原视频文件、创作者署名和公开的原文提示词。想用 HappyWan 把自己的歌做成 MV，可以直接在 SunoMV 开拍。",
+  "model": "HappyWan",
+  "collectedOn": "2026-12-10",
+  "publicationCutoffUtc": "2026-12-07T15:00:00Z",
+  "maxDurationSeconds": 60,
+  "topics": [
+    "happywan",
+    "happy-wan",
+    "alibaba",
+    "wan",
+    "black-falcon",
+    "fal",
+    "ai-video",
+    "text-to-video",
+    "image-to-video",
+    "reference-to-video",
+    "ai-music-video",
+    "sunomv"
+  ],
+  "site": {
+    "name": "SunoMV",
+    "host": "suno.bi",
+    "landingUrl": "https://suno.bi/features/happy-wan",
+    "landingUrlZh": "https://suno.bi/zh/ai-music-video-generator",
+    "cta": "Turn your song into a music video with HappyWan on SunoMV",
+    "ctaZh": "在 SunoMV 用 HappyWan 把你的歌做成 MV"
+  },
+  "mediaHosts": [
+    "bibigpt-apps.chatvid.ai"
+  ],
+  "categories": [
+    {
+      "id": "official",
+      "en": "Official",
+      "zh": "官方"
+    },
+    {
+      "id": "longtake",
+      "en": "One-take long shots",
+      "zh": "一镜到底长镜头"
+    },
+    {
+      "id": "film",
+      "en": "Short films & stories",
+      "zh": "短片与故事"
+    },
+    {
+      "id": "anime",
+      "en": "Anime & illustration",
+      "zh": "动画与插画"
+    },
+    {
+      "id": "music",
+      "en": "Music, dance & MV",
+      "zh": "音乐、舞蹈与 MV"
+    },
+    {
+      "id": "voice",
+      "en": "Dialogue & voices",
+      "zh": "对白与配音"
+    },
+    {
+      "id": "workflow",
+      "en": "Reference workflows",
+      "zh": "参考图工作流"
+    },
+    {
+      "id": "comparison",
+      "en": "Model comparisons",
+      "zh": "模型对比"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-10",
+      "en": "First release, three days after HappyWan launched.",
+      "zh": "HappyWan 发布三天后首发。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "samyazaspeaks-478945",
+      "title": "Tracking shot through a flooded city: mech vs sea creature",
+      "titleZh": "洪水城市里的跟拍长镜头：机甲对海怪",
+      "category": "film",
+      "author": {
+        "name": "Samyaza Speaks",
+        "handle": "SamyazaSpeaks",
+        "url": "https://x.com/SamyazaSpeaks"
+      },
+      "sourceUrl": "https://x.com/SamyazaSpeaks/status/2130112045320478945",
+      "publishedAt": "2026-12-08T01:27:41Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130112045320478945-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130112045320478945-video.mp4",
+      "durationSeconds": 45.06,
+      "note": "Generated on Venice. 45 seconds in one pass."
+    },
+    {
+      "id": "jackchen1919-315938",
+      "title": "Journey to the West monk and the tongue-out meme, in 3D animation",
+      "titleZh": "3D 动画版唐僧与吐舌头梗",
+      "category": "anime",
+      "author": {
+        "name": "怪侠一只驴",
+        "handle": "jackchen1919",
+        "url": "https://x.com/jackchen1919"
+      },
+      "sourceUrl": "https://x.com/jackchen1919/status/2130583652757315938",
+      "publishedAt": "2026-12-09T08:41:41Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130583652757315938-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130583652757315938-video.mp4",
+      "durationSeconds": 30.04
+    },
+    {
+      "id": "d-studioproject-560817",
+      "title": "Typhoon at sea: destroyers, a giant knight and a colossal squid (45s, 17 shots)",
+      "titleZh": "台风海面：驱逐舰、巨型骑士与巨型乌贼大战（45 秒 17 镜）",
+      "category": "film",
+      "author": {
+        "name": "DStudioproject",
+        "handle": "D_studioproject",
+        "url": "https://x.com/D_studioproject"
+      },
+      "sourceUrl": "https://x.com/D_studioproject/status/2130327531727560817",
+      "publishedAt": "2026-12-08T15:43:57Z",
+      "prompt": "SCENE CONTEXT\nDay, the first hour of a typhoon over an open storm-grey sea. Three destroyers shell a giant knight who stands guard in the water; one giant arm breaks a ship in two; a colossal squid rises between the ships and the knight and fights him; the two ships left turn their guns onto the squid; the knight kills it; the guns fall silent. One young woman on a bridge wing only watches: the film is read through her face.\n\nACTIVE REFERENCES\n[image 1]: the place: open sea under a typhoon sky: gunmetal and slate-grey water, white foam, grey rain curtains, one cold silver break low in the cloud at the left. It gives the water, sky, light and colour of every shot, not the framing.\n[image 2]: THE WITNESS, the only person in the film: a woman of about 30, dark hair tied back, dark blue work uniform, orange life vest, binoculars on a short strap flat on her chest. 100% matches the reference.\n[image 3]: her face close. 100% matches the reference.\n[image 4]: her back.\n[image 5]: a sheet of this ONE woman in three views.\n[image 6]: THE DESTROYER: 150 m of plain unmarked grey steel, decks bare; on its foredeck one remote box turret with one long barrel. All three ships are this ship. 100% matches the reference.\n[image 7]: size card: the woman at the destroyer's bow at true proportion, the hull ninety times longer than she is tall. Read it for size only.\n[image 8]: THE KNIGHT, a giant in sea-worn plate armour and a crimson cloak: a smooth closed helm, flat-faced, one horizontal eye slit, a low fin crest; one long plain steel sword. 100% matches the reference.\n[image 9]: his helm close.\n[image 10]: a sheet of this ONE knight in three views.\n[image 11]: THE SQUID, a real deep-sea squid grown to the knight's size: a long torpedo mantle with two fins, a short head with two huge round eyes, eight thick arms and two longer thin tentacles, a black beak inside the ring of arms; wet dark oxblood-red skin. 100% matches the reference.\n[image 12]: its eye close: a black pupil in a dull silver ring.\n[image 13]: one arm close: two rows of bone-grey suckers and black hooks on its underside.\n[image 14]: a sheet of this ONE squid: the whole animal in profile, and three views.\n[image 15]: size card of the giants: one destroyer on the waterline, the squid risen beside it, mantle under water, arms on the knight, the knight thigh-deep. Read it for size and for how the squid lies, not for framing.\n[image 16]: THE CUT SQUID, the same animal from 21.4 s to its death: THREE arms are short stumps with flat pale cut ends, five arms and two thin tentacles whole. 100% matches the reference.\n[image 17]: its head close: the three stumps.\nEvery reference picture is a flash photo on a plain backdrop: only its subject enters the film, lit by the scene's light.\n\nLOCATION MAP\nOpen sea, no land. ONE AXIS for the whole film: the fleet is at frame-left or along the bottom-left edge, bows pointing right; everything the fleet looks at and fires at lies toward frame-right. Along that one line, outward from her ship: her seaward rail; one ship-length off it, the neighbouring destroyer; under and just beyond these two ships, the water where the squid lies; far beyond, the knight. Once risen, the squid lies between the ships and the knight: arms and head toward the knight at frame-right, mantle sloping back into the sea toward the ships. The camera always stands on the fleet's side. Wind drives spray, smoke, rain and the knight's cloak from frame-left to frame-right.\n\nFIRST FRAME AND SPATIAL BLOCKING\nThe first frame is the frame of shot 1: [image 8] fills the right half, thigh-deep, both gauntlets on the pommel of his planted sword, low cloud at his shoulders, the storm wall behind him; THREE destroyers are thin grey slivers along the bottom-left edge.\nWho exists: one woman, one knight, one squid, three destroyers, two from 6.2 s; nobody else: every deck and rail is bare wet steel; the guns are remote turrets that turn and fire by themselves.\nTHREE SCALES, one per shot, kept apart.\nHER SHOTS (2, 4, 7, 9, 11, 14, 17): the camera stands on her bridge wing within three steps of her. The frame holds only her, the rail, the wet grey steel of the wing, sky, rain and spray; behind her soft slate haze; her binoculars hang flat on her chest. The ships, every gun and both giants are outside these frames; what she looks at is shown in the next shot.\nEYE SHOT (5): her shot plus the water at the foot of her own hull.\nSHIP SHOTS (3, 12): ships near, bare steel; the giants are outside the frame or one dark mass in the haze far at frame-right.\nGIANT SHOTS (1, 6, 8, 10, 13, 15, 16): the camera is kilometres behind the fleet on the longest lens, space flattened. The giants fill the frame; the destroyers are thin grey slivers along the bottom-left edge, bows right, at their true size, as in [image 15]; the nearest thing to the lens is open water.\nSIZE: He stands thigh-deep, two destroyer-lengths tall above the water; a destroyer is as long as his forearm. The squid is his size: its mantle as long as he is tall above the water, one arm thicker than a destroyer's hull, its eye as wide as a destroyer's deck. On deck she is as small against her ship as in [image 7].\n\nFORMAT MODE\nCONTROLLED MULTI-SHOT SEQUENCE: 17 shots in 45 seconds, 16 HARD CUTS at 3.0, 4.4, 8.0, 10.2, 13.2, 17.0, 18.2, 22.2, 23.4, 27.4, 28.8, 31.2, 34.4, 35.6, 40.0 and 42.2 s and nowhere else. One camera position and one move per shot. Real-time motion in every shot. Every cut keeps the place, the weather, the light, the one axis, every mark and the state of every ship.\n\nOPTICS\nLENS 8°: 8° diagonal field of view from kilometres behind the fleet: ships, giants and storm wall stacked flat, haze and rain between.\nLENS 47°: 47° diagonal field of view, natural perspective; the camera two steps from her, the haze behind her soft.\nLENS 84°: 84° diagonal field of view, camera one step from her; near hands large, deep focus down to the water.\nLENS 29°: 29° diagonal field of view, camera two steps from her face; her face sharp, the sky behind her a soft slate wash.\n\nCAMERA\nCarried by a human operator: breath and weight shift in every frame, a hard jolt and an organic correction on every salvo and impact; on her ship the camera rides the roll of the deck. Frame 16:9.\n\nACTION TIMING\nSHOT 1 (0.0-3.0 s). GIANT SHOT. LENS 8°. Locked, jolted once by each salvo. [image 8] fills the right half of the frame from thighs to helm, facing frame-left toward the ships, both gauntlets on the pommel of his planted sword; THREE destroyers of [image 6] in a staggered row are thin grey slivers along the bottom-left edge, bows right. A destroyer is as long as his forearm. 0.3 s the three ships' guns flash, every barrel pointing frame-right; tracers fly left to right. 0.9 s white-orange bursts flower on his breastplate and leave soot; lightning forks in the storm wall behind him. 2.2 s, unmoved, he tilts his helm, the helm of [image 9], DOWN at the water beside the ships.\nCUT. SHOT 2 (3.0-4.4 s). HER SHOT. LENS 47°. Camera at her right front, jolting with the shot. [image 2] chest-up on the left third, body and face turned to frame-right, both hands on the rail. 3.2 s a gun fires outside the frame: its flash lights her from below; she flinches, shoulders jumping, eyes wide, far and high toward frame-right, lips parting. 4.0 s her eyes drop to the water near and low on her seaward side; her brows knit.\nCUT. SHOT 3 (4.4-8.0 s). SHIP SHOT. LENS 47°. Camera low on the water, 300 m off the neighbour's beam. The neighbouring destroyer of [image 6] lies broadside across the middle of the frame, bows right. 4.7 s the sea on its far side bulges black. 5.3 s ONE arm of [image 13] bursts up there, dark red, thicker than the hull, three masts tall. 6.2 s it falls across the ship's middle and coils once round it: the hull SNAPS in two in a white burst of steam. 7.2 s bow and stern tilt up and apart; the arm uncoils and slides back into the sea.\nCUT. SHOT 4 (8.0-10.2 s). HER SHOT. LENS 47°. Camera running backwards before her, swinging round to the rail. [image 2] chest-up, turned to frame-right. 8.1 s a sheet of spray and steam whips across her; she throws her left forearm over her face and turns her shoulder into it. 8.8 s the arm comes down: eyes wide, a sharp breath in. 9.0 s she sprints three strides across the wing to the seaward rail at frame-right. 9.9 s both hands land on the rail; she leans out and looks DOWN.\nCUT. SHOT 5 (10.2-13.2 s). EYE SHOT. LENS 84°. Camera at her right shoulder, leaning out with her, looking 60° down the hull. Her white knuckles on the rail are near and large; the back of her head, as in [image 4], is at the frame edge; the wet grey plates of her hull run straight down to dark slate water. 10.6 s at the foot of the hull the dark water pales: one eye of [image 12], as wide as her ship, rolls up under the surface, a black pupil in a dull silver ring. 11.4 s the pupil widens on her; she goes rigid, breath stopped. 12.2 s an arm tip of [image 13] slides up out of the water along the hull plates below her, suckers gripping the steel. 12.8 s she shoves herself back from the rail.\nCUT. SHOT 6 (13.2-17.0 s). GIANT SHOT. LENS 8°. The far view of shot 1, tilting up slowly with the rising body. Two destroyers are slivers at the bottom-left; [image 8] stands at the right edge. A destroyer is as long as his forearm. 13.4 s the sea one ship-length beyond the nearer destroyer, toward frame-right, domes. 14.0 s the arms of [image 11] burst up out of the dome one after another like a forest of masts. 15.0 s the head with its silver eye and the long dark red mantle heave up behind the arms, the mantle sloping back into the sea toward the ships as in [image 15], waterfalls pouring off it; lightning behind it; the two ships heel away on its wave. 16.0 s at the right the knight draws his sword out of the seabed and takes one slow stride toward it, the sea breaking white.\nCUT. SHOT 7 (17.0-18.2 s). HER SHOT. LENS 47°. Camera two steps before her, low, tilting up with her gaze. [image 2] waist-up has backed against the wing's grey steel bulkhead, both palms flat on the steel behind her, turned to frame-right. Her head tilts back as her eyes climb something rising far above her at frame-right; her mouth opens without a sound; her chest pumps.\nCUT. SHOT 8 (18.2-22.2 s). GIANT SHOT. LENS 8°. Side-on three-quarter, following the giants a beat late. [image 11] at the middle of the frame, arms toward the knight, mantle sloping into the sea at the left; [image 8] at the right, facing it, the sword drawn back over his right shoulder in both gauntlets; two destroyers are slivers at the bottom-left. A destroyer is as long as his forearm. 18.4 s ONE arm rears up above his helm and comes down at him. 18.9 s one flat sweep, no sparks: the blade passes CLEAN THROUGH that arm at its middle and its upper half comes away whole. 19.4 s that cut-off half, long as a destroyer, drops flat into the sea between them: a white column; the stump jerks back, half as long, its pale flat cut end pouring black ink. 20.2 s two more arms whip in low. 20.6 s his back-swing shears through both: two cut-off lengths drop and splash side by side. 21.4 s the squid recoils, now the squid of [image 16]: THREE SHORT STUMPS with pale cut ends among five whole arms, streaming ink.\nCUT. SHOT 9 (22.2-23.4 s). HER SHOT. LENS 47°. Camera close at her right front. [image 2] chest-up on the left third, back at the rail, both hands gripping it, leaning toward frame-right. Jaw clenched, brows drawn, eyes darting high at frame-right; far spray pelts her, she flinches, her eyes never leaving it.\nCUT. SHOT 10 (23.4-27.4 s). GIANT SHOT. LENS 8°. The view of shot 8, dropping with the knight. The cut squid of [image 16] at the middle: five whole arms reach for him, THREE SHORT STUMPS wave short of him; [image 8] at the right, the sword in his right gauntlet; two destroyers are slivers at the bottom-left. 23.6 s the two long thin tentacles shoot out and lash round his neck. 24.4 s he is dragged down onto one knee, the sea exploding white round him. 25.2 s the squid's head rears over his left shoulder, its beak dry. 26.2 s the black beak closes on his left pauldron: orange sparks only, the plate buckles, nothing sprays. He stays up on that knee, the sword upright in his right gauntlet, his helm turning slowly toward the eye.\nCUT. SHOT 11 (27.4-28.8 s). HER SHOT. LENS 47°. Camera three steps from her, struck by the same water. [image 2] at the rail, turned to frame-right. 27.5 s a wall of grey water bursts over the rail in front of her and buries the wing knee-deep; it knocks her down onto one knee, one arm hooked round the rail. 28.3 s the water drains off the steel; she hauls herself up the rail, soaked, her eyes going straight back up to frame-right.\nCUT. SHOT 12 (28.8-31.2 s). SHIP SHOT. LENS 47°. Camera low on her bare foredeck behind the turret, looking along the barrel, swinging down with it. The grey box turret of [image 6] and its ONE long barrel fill the left half, pointing high to frame-right. 29.0 s by itself the turret swings a short arc and the barrel DROPS from high to level, still pointing frame-right. 29.8 s it fires: flash, smoke. 30.4 s beyond the bow the other destroyer's gun fires the same way: two tracers run left to right into the rain, toward one dark mass far at frame-right.\nCUT. SHOT 13 (31.2-34.4 s). GIANT SHOT. LENS 8°. The view of shot 8, jolted by the salvo. The cut squid of [image 16] at the middle, three short stumps among five arms, its beak on the pauldron of [image 8], who kneels on one knee at the right, the two tentacles taut round his neck; two destroyers are slivers at the bottom-left. 31.4 s tracers come in from the left edge and burst across the mantle: white-orange flowers, sparks, grey smoke, no red spray. 32.0 s the squid flinches, its beak letting go, dry. 32.6 s the knight swings his blade up through the two taut tentacles: both PART at the cut, dry; the loose ends fall off his shoulders into the sea. 33.2 s he rises off his knee. 33.8 s his left gauntlet clamps on the squid's head above its eye and forces it down onto the water before him; his right lifts the sword point-down high above it.\nCUT. SHOT 14 (34.4-35.6 s). HER SHOT. LENS 47°. Camera close at her right front. [image 2] chest-up on the left third, soaked, both hands on the rail, chin lifted high toward frame-right. 34.9 s blue-white lightning light floods her face from frame-right; she squints hard into it, lips parted.\nCUT. SHOT 15 (35.6-40.0 s). GIANT SHOT. LENS 8°. Side-on, rocking back once at the thrust. [image 8] at the right, standing thigh-deep; his left gauntlet pins the head of the cut squid of [image 16] down on the water straight in front of him, its eye toward the camera; the sword is raised point-down in his right gauntlet, its point directly above that head; the mantle trails into the sea at the left; two destroyers are slivers at the bottom-left. 35.6 s lightning stands on the raised blade: blue-white fire runs down the steel to his gauntlet; he does not move. 36.4 s he drives the burning blade straight down INTO the head between its eyes, beside his left gauntlet: half the blade goes in and through, steam and black ink welling round the steel. The sword STANDS in the head; he HOLDS a full second. 38.0 s the eye goes dark: the silver ring dulls, the pupil spreads wide and still; its five whole arms fall slack into the sea beside the three stumps. 39.0 s he pulls the blade straight up out of the head and lets go: the body rolls and slides under, fins last.\nCUT. SHOT 16 (40.0-42.2 s). GIANT SHOT. LENS 8°. The far view of shot 1, rocking once on the ring wave. Every gun stops at 40.0 s. [image 8] fills the right half of the frame in the exact pose of the first frame: the sword already stands planted point-down in the sea before him, both gauntlets on its pommel at chest height; he does not lift it or push it again. Two destroyers are slivers along the bottom-left edge, barrels still. 40.4 s at the middle the last fin of the squid slips under; a black stain spreads there. 41.6 s his helm turns toward the ships at frame-left.\nCUT. SHOT 17 (42.2-45.0 s). HER SHOT. LENS 29°. Camera two steps before her, pushing in half a step. The face of [image 3] fills the frame, a little left of the middle, looking up and to frame-right at the knight. Rain runs down her face, wet hair stuck to her brow, eyes wide and fixed, lips parted. 43.0 s a slow breath goes out of her. 43.8 s far lightning lights her face for an instant. 44.4 s she blinks rain away once, still staring. LAST FRAME: her face.\n\nPHYSICS\nThe giants have the mass of mountains: every move of a giant takes whole seconds; water answers a beat late and falls off them for seconds. The squid is muscle without bone: its arms coil, grip and slide. Ink is a heavy liquid: it pours down and spreads flat on the water, never hangs or branches in the air.\n\nLIGHTING\nStorm daylight, no sun. One key: cold silver light through one break low in the cloud at frame-left, behind the fleet, as in [image 1]; it rims the ships, the foam and the near flanks of the giants. The storm wall behind the giants is the darkest thing in every frame. The squid is wet and dark: black shapes edged in silver, its dark red showing only where gun flashes and lightning hit. In her shots the break is behind her: a cold silver rim on wet hair, shoulder and rail, her face in soft grey storm light. Lightning for an instant at 0.9, 15.0, 34.9-36.4 and 43.8 s only. Rain reaches the ships at 22.2 s and is heavy by 42.2 s. Colours: the sea in every shot is the water of [image 1]: gunmetal, dark slate and dull grey-green, almost colourless, with white foam, white spray and grey rain curtains. The crimson cloak, the orange vest and the dark red squid are the only colours.\n\nAUDIO\nWordless: sound effects and music only; no human voice: from her only one sharp breath in at 8.8 s and one slow breath out at 43.0 s. Naval guns to 4.4 s and from 29.8 to 40.0 s, then none; thunder; a hull snapping at 6.2 s; a wet roar under the sea at 14.0 s; two sword strokes through flesh at 18.9 and 20.6 s; a thunderclap on the blade at 35.6 s; one sword thrust at 36.4 s; heavy rain. Music: war drums and low brass; full brass at 36.4 s; from 40.0 s only rain, wind and one long low brass note.\n\nPOSITIVE CONSTRAINTS\nPhotoreal live-action war film at sea, real weight, fine grain, haze and spray before the lens.\nShe is a witness: she watches, flinches, holds on, stares and breathes. She stays on her bridge wing the whole film and faces frame-right in every shot she is in. Her hands hold the rail, cover her face, press the steel behind her or hang at her sides; nothing on any ship answers her.\nEvery barrel points frame-right and every tracer flies left to right. Every turret is the box turret of [image 6].\nThree ships until 6.2 s, then two; the neighbour stays as two tilted halves.\nThe squid is one real animal: to 18.9 s exactly the body of [image 14]; from 21.4 s to its death exactly [image 16] in every shot: five whole arms and three short stumps in the same places. No cut arm is ever long or whole again.\nThe knight is slow and final: shells, hooks and the beak change nothing in his purpose; the sword never leaves his right gauntlet.\nEvery sword stroke that meets an arm or a tentacle cuts it in two: the cut-off part falls into the sea, the stump stays short, its cut end pale and dry once the stroke is over; nothing grows back.\nLIQUID: the squid gives out dark liquid at TWO moments only: at the sword strokes of 18.9-21.4 s and at the thrust of 36.4 s. At every other moment nothing leaves its beak, mouth, funnel or skin: no red or dark liquid, no ink, no spray, no drops, no stain on the water - not when it grips him, not when the beak bites, not when the shells hit.\nMarks stay to the last frame: soot flowers on his breastplate; his dented left pauldron from 26.2 s; scorch marks on the mantle from 31.4 s; two cut tentacles from 32.6 s.",
+      "promptSourceUrl": "https://x.com/D_studioproject/status/2130327548676685941",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130327531727560817-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130327531727560817-video.mp4",
+      "durationSeconds": 44.03,
+      "note": "The author split the prompt across a thread (17 shots, 45 seconds). The prompt below is the full text from the fourth post, starting at the scene context."
+    },
+    {
+      "id": "axultan-490548",
+      "title": "Street combat in a ruined city, soldiers and drones",
+      "titleZh": "废墟城市里的街巷战，士兵与无人机",
+      "category": "film",
+      "author": {
+        "name": "Axultan",
+        "handle": "axultan",
+        "url": "https://x.com/axultan"
+      },
+      "sourceUrl": "https://x.com/axultan/status/2130282653769490548",
+      "publishedAt": "2026-12-08T12:45:38Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130282653769490548-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130282653769490548-video.mp4",
+      "durationSeconds": 30.04
+    },
+    {
+      "id": "hasamaru-studio-700627",
+      "title": "Rain-soaked cyberpunk city and a neon bar",
+      "titleZh": "雨夜赛博朋克城市与霓虹酒吧",
+      "category": "film",
+      "author": {
+        "name": "はさまるスタジオ (Hasamaru Studio)",
+        "handle": "hasamaru_studio",
+        "url": "https://x.com/hasamaru_studio"
+      },
+      "sourceUrl": "https://x.com/hasamaru_studio/status/2130584946020700627",
+      "publishedAt": "2026-12-09T08:46:50Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130584946020700627-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130584946020700627-video.mp4",
+      "durationSeconds": 20
+    },
+    {
+      "id": "charaspowerai-397699",
+      "title": "Action and VFX stress test: armored creature fight and a glowing sword",
+      "titleZh": "动作与特效压力测试：披甲怪物对打与发光长剑",
+      "category": "film",
+      "author": {
+        "name": "Pierrick Chevallier | IA",
+        "handle": "CharaspowerAI",
+        "url": "https://x.com/CharaspowerAI"
+      },
+      "sourceUrl": "https://x.com/CharaspowerAI/status/2130009043989397699",
+      "publishedAt": "2026-12-07T18:38:24Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130009043989397699-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130009043989397699-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "lolita-9dzz-279493",
+      "title": "Desert warrior vs giant spider mechs: HappyWan vs Seedance 2.5",
+      "titleZh": "沙漠战士对巨型蜘蛛机甲：HappyWan 对比 Seedance 2.5",
+      "category": "comparison",
+      "author": {
+        "name": "AR",
+        "handle": "lolita_9dzz",
+        "url": "https://x.com/lolita_9dzz"
+      },
+      "sourceUrl": "https://x.com/lolita_9dzz/status/2130392882943279493",
+      "publishedAt": "2026-12-08T20:03:38Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130392882943279493-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130392882943279493-video.mp4",
+      "durationSeconds": 30.08,
+      "note": "Side-by-side: HappyWan on top, Seedance 2.5 below. The author prefers Seedance for scale and says HappyWan cuts every couple of seconds."
+    },
+    {
+      "id": "maxescu-065835",
+      "title": "Multi-reference grid workflow: Mediterranean villa scenes",
+      "titleZh": "多参考图拼板工作流：地中海别墅场景",
+      "category": "workflow",
+      "author": {
+        "name": "Alex Patrascu",
+        "handle": "maxescu",
+        "url": "https://x.com/maxescu"
+      },
+      "sourceUrl": "https://x.com/maxescu/status/2130161242795065835",
+      "publishedAt": "2026-12-08T04:43:11Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130161242795065835-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130161242795065835-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "The frame shows the reference grid used for the shot. The author posted the prompt in a reply that was not collected, so none is listed here."
+    },
+    {
+      "id": "yaseenk7212-886756",
+      "title": "Saloon card game and a cowgirl gunslinger (HappyWan Prime)",
+      "titleZh": "酒馆牌局与女牛仔枪手（HappyWan Prime）",
+      "category": "film",
+      "author": {
+        "name": "Yaseen Khan Gul",
+        "handle": "YaseenK7212",
+        "url": "https://x.com/YaseenK7212"
+      },
+      "sourceUrl": "https://x.com/YaseenK7212/status/2130284048232886756",
+      "publishedAt": "2026-12-08T12:51:10Z",
+      "prompt": "Cowgirl: 25-year-old gunslinger woman, platinum blonde bob with bangs, green eyes, wide-brim tan hat, black choker, white puffy shirt, denim shorts, cream boots, silver revolver in a thigh holster. Loves being underestimated. Voice: a 25-year-old American woman, playful drawl. However, when a gun is aimed at her, she smiles wider. Eye life: slow lazy blinks, sharp catchlights. Character appearance only.\nOutlaw: muscular outlaw, black sleeveless leather vest, black hat, stubble. Voice: gravelly American man. Character appearance only.\nBartender: bearded, gray vest. Character appearance only.\n\nSunlit Western saloon at noon: swinging doors frame left, long bar with bottle shelves frame right, card tables center. Normal speed. Resolves with her on a bar stool, the outlaw out cold.\n\nGame cinematic realism, dust, warm backlight, golden rim light, faces in soft shade. Anamorphic widescreen, shallow depth of field. 47 degree field of view wides, 18 degree close-ups. No subtitles, no text, no logos.\n\nCUT 0-7s - ground-level wide inside the saloon, Cowgirl frame center in the doorway, normal - The swinging doors push open against the bright street; her cream boots step onto the plank floor framed from the knees down, holster swinging at her thigh. The camera whip pans right to a round table where Outlaw sits center between two bearded card players; all three look up from their cards and freeze, the outlaw's eyes narrowing. - HARD CUT -\n\nCUT 7-13s - close-up Cowgirl face center, normal - Under the wide tan hat brim her face is in shade. She tilts her chin up slowly and the sunlight slides down from the brim across her green eyes and red lips. Her eyes sweep left to right across the room, unhurried, a lazy blink, a tiny smirk tugging one corner of her mouth as the table stares. Platinum hair stirs in the draft from the doors. - HARD CUT -\n\nCUT 13-20s - medium wide, Cowgirl frame left at the bar, Bartender behind it frame right, normal - She walks along the bar, boots ringing on the planks, and settles onto a bar stool one elbow on the wood. The bartender slides a short glass of whiskey 2 meters down the bar; it stops against her fingers. She swivels to face the room and says \"Gentlemen. Who's buying this pretty lady a drink?\" - HARD CUT -\n\nCUT 20-26s - medium, Outlaw frame center at the same card table, normal - The outlaw kicks his chair back and rises, towering over the table, cards scattering to the floor. He draws a revolver from his hip and points it straight toward her past camera, arm locked, jaw clenched, nostrils flaring, and growls \"Go to hell.\" The two card players beside him lean away fast, both hands raised high. - HARD CUT -\n\nCUT 26-32s - medium, Cowgirl frame left on the bar stool, Bartender blurred behind frame right, normal - Her smile widens. In one blur she draws from the thigh holster and fires; a single shot cracks, muzzle flash lighting her face. Off frame a heavy body crashes down. She raises the smoking barrel beside her cheek, blows the smoke away and says \"Looks like I've still got my charm.\" - HARD CUT -\n\nCUT 32-38s - wide, Outlaw on the floor center, Cowgirl at the bar frame right, normal - The outlaw lies flat on his back between the card tables, out cold, his black hat rolling away across the planks with a smoking hole through the crown. The card players slowly lower their hands; one pushes his pile of chips across the table toward her. Behind the bar the bartender pours a fresh whiskey. - HARD CUT -\n\nCUT 38-45s - close-up Cowgirl face frame center, Bartender blurred behind, normal - She spins the revolver once and holsters it, crosses her legs on the stool and lifts the fresh whiskey. To the bartender, without looking back, she says \"Whiskey, please. Put it on the fellow who just hit the floor.\" Then she looks straight into the lens and winks, a tiny pink sparkle glinting at the corner of her eye.\n\n*Door hinges, spurs, chips, glass sliding, chair scrape, one gunshot, a body thud.*",
+      "promptSourceUrl": "https://x.com/YaseenK7212/status/2130284348242899388",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130284048232886756-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130284048232886756-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "HappyWan Prime. The prompt is from the author's own reply to the post."
+    },
+    {
+      "id": "angrytomtweets-154569",
+      "title": "Pink samurai mech and a green-haired heroine in a ruined city",
+      "titleZh": "废墟城市里的粉色武士机甲与绿发女主",
+      "category": "film",
+      "author": {
+        "name": "Angry Tom",
+        "handle": "AngryTomtweets",
+        "url": "https://x.com/AngryTomtweets"
+      },
+      "sourceUrl": "https://x.com/AngryTomtweets/status/2130764013869154569",
+      "publishedAt": "2026-12-09T20:38:23Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130764013869154569-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130764013869154569-video.mp4",
+      "durationSeconds": 40.06,
+      "note": "Source images made with Nano Banana 3; video made with HappyWan on Higgsfield."
+    },
+    {
+      "id": "aiwithaly-904787",
+      "title": "Christmas shopping date in a romance-anime style",
+      "titleZh": "圣诞购物约会，爱情动漫风",
+      "category": "anime",
+      "author": {
+        "name": "Ali",
+        "handle": "aiwithaly",
+        "url": "https://x.com/aiwithaly"
+      },
+      "sourceUrl": "https://x.com/aiwithaly/status/2130603960876904787",
+      "publishedAt": "2026-12-09T10:02:23Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130603960876904787-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130603960876904787-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "saniaspeaks-605946",
+      "title": "Open-world crime trailer with one consistent muscle car",
+      "titleZh": "开放世界犯罪预告片，同一辆肌肉车全程不变形",
+      "category": "film",
+      "author": {
+        "name": "𝗦𝗮𝗻𝗶𝗮",
+        "handle": "saniaspeaks_",
+        "url": "https://x.com/saniaspeaks_"
+      },
+      "sourceUrl": "https://x.com/saniaspeaks_/status/2130277749818605946",
+      "publishedAt": "2026-12-08T12:26:08Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130277749818605946-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130277749818605946-video.mp4",
+      "durationSeconds": 30.05
+    },
+    {
+      "id": "diplomeme-511371",
+      "title": "Bus window, track meet and a first meeting, in one generation",
+      "titleZh": "公交车窗、田径场上的偶遇，一次生成",
+      "category": "film",
+      "author": {
+        "name": "ᴍᴜʀᴘʜʏ",
+        "handle": "Diplomeme",
+        "url": "https://x.com/Diplomeme"
+      },
+      "sourceUrl": "https://x.com/Diplomeme/status/2130520537168511371",
+      "publishedAt": "2026-12-09T04:30:53Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130520537168511371-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130520537168511371-video.mp4",
+      "durationSeconds": 45.05
+    },
+    {
+      "id": "heavypulp-594546",
+      "title": "Physics test: shotgun blast through a watermelon at dusk",
+      "titleZh": "物理测试：黄昏里霰弹枪打西瓜",
+      "category": "film",
+      "author": {
+        "name": "Heavy Pulp",
+        "handle": "heavypulp",
+        "url": "https://x.com/heavypulp"
+      },
+      "sourceUrl": "https://x.com/heavypulp/status/2130452199402594546",
+      "publishedAt": "2026-12-08T23:59:20Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130452199402594546-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130452199402594546-video.mp4",
+      "durationSeconds": 45.06,
+      "note": "The author calls the model \"WAN 4.0\"; it is HappyWan."
+    },
+    {
+      "id": "0xink-957346",
+      "title": "Miami street heroine: a phone call, then an explosion",
+      "titleZh": "迈阿密街头女主：边打电话边遇爆炸",
+      "category": "anime",
+      "author": {
+        "name": "INK",
+        "handle": "0xInk_",
+        "url": "https://x.com/0xInk_"
+      },
+      "sourceUrl": "https://x.com/0xInk_/status/2130351599960957346",
+      "publishedAt": "2026-12-08T17:19:36Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130351599960957346-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130351599960957346-video.mp4",
+      "durationSeconds": 10.77
+    },
+    {
+      "id": "artedeingenio-523129",
+      "title": "Mixed-media animation: a hand-drawn tall house and its builder",
+      "titleZh": "手绘混合媒介动画：一栋瘦高小屋和它的主人",
+      "category": "anime",
+      "author": {
+        "name": "OscarAI",
+        "handle": "Artedeingenio",
+        "url": "https://x.com/Artedeingenio"
+      },
+      "sourceUrl": "https://x.com/Artedeingenio/status/2130281775704523129",
+      "publishedAt": "2026-12-08T12:42:08Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130281775704523129-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130281775704523129-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "manaimovie-008483",
+      "title": "45-second live-style music video from one character image and an MP3",
+      "titleZh": "一张角色图加一段 MP3 生成 45 秒演唱会风 MV",
+      "category": "music",
+      "author": {
+        "name": "Mankyu | AI動画生成",
+        "handle": "manaimovie",
+        "url": "https://x.com/manaimovie"
+      },
+      "sourceUrl": "https://x.com/manaimovie/status/2130589492793008483",
+      "publishedAt": "2026-12-09T09:04:54Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130589492793008483-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130589492793008483-video.mp4",
+      "durationSeconds": 45.05,
+      "note": "References: one character illustration and an MP3. Lip-sync, camera cuts and dance follow the track."
+    },
+    {
+      "id": "aigcxxx-250821",
+      "title": "Same prompt and references: HappyWan 45s vs Seedance 2.5 30s",
+      "titleZh": "同提示词同参考：HappyWan 45 秒对比 Seedance 2.5 30 秒",
+      "category": "comparison",
+      "author": {
+        "name": "就爱迟到",
+        "handle": "AIGCxxx",
+        "url": "https://x.com/AIGCxxx"
+      },
+      "sourceUrl": "https://x.com/AIGCxxx/status/2130413995270250821",
+      "publishedAt": "2026-12-08T21:27:32Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130413995270250821-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130413995270250821-video.mp4",
+      "durationSeconds": 45.07,
+      "note": "Side-by-side: HappyWan (45 s) on top, Seedance 2.5 (30 s) below, same prompt and references. The author says HappyWan did not reproduce the reference image well."
+    },
+    {
+      "id": "adam38363368936-495228",
+      "title": "Donghua-style Heaven-Swallowing Art master and disciples",
+      "titleZh": "国漫风《吞天神功》师徒修炼",
+      "category": "anime",
+      "author": {
+        "name": "Adam也叫吉米",
+        "handle": "Adam38363368936",
+        "url": "https://x.com/Adam38363368936"
+      },
+      "sourceUrl": "https://x.com/Adam38363368936/status/2130195010142495228",
+      "publishedAt": "2026-12-08T06:57:22Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130195010142495228-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130195010142495228-video.mp4",
+      "durationSeconds": 45.07
+    },
+    {
+      "id": "monokern-910650",
+      "title": "Final boss fight: storm cloud, planets and a green portal",
+      "titleZh": "最终 Boss 战：乌云、行星和绿色传送门",
+      "category": "film",
+      "author": {
+        "name": "monokern",
+        "handle": "monokern",
+        "url": "https://x.com/monokern"
+      },
+      "sourceUrl": "https://x.com/monokern/status/2130029115113910650",
+      "publishedAt": "2026-12-07T19:58:09Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130029115113910650-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130029115113910650-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "tanluai-963052",
+      "title": "45-second one-take through a crowded bar of costumed characters",
+      "titleZh": "45 秒一镜到底穿过挤满各式服装角色的酒馆",
+      "category": "longtake",
+      "author": {
+        "name": "探路AI",
+        "handle": "TanLuAI",
+        "url": "https://x.com/TanLuAI"
+      },
+      "sourceUrl": "https://x.com/TanLuAI/status/2130206576220963052",
+      "publishedAt": "2026-12-08T07:43:19Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130206576220963052-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130206576220963052-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "zephyraleigh-700326",
+      "title": "Waltz in a moonlit rehearsal hall, anime style",
+      "titleZh": "月光排练厅里的华尔兹，动漫风",
+      "category": "anime",
+      "author": {
+        "name": "Zephyra Leigh",
+        "handle": "ZephyraLeigh",
+        "url": "https://x.com/ZephyraLeigh"
+      },
+      "sourceUrl": "https://x.com/ZephyraLeigh/status/2130376868033700326",
+      "publishedAt": "2026-12-08T19:00:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130376868033700326-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130376868033700326-video.mp4",
+      "durationSeconds": 45.12,
+      "note": "Source images made with Nano Banana 3; video made with HappyWan on Higgsfield."
+    },
+    {
+      "id": "arvin010717-020615",
+      "title": "45-second one-take through an Art Deco jazz lounge",
+      "titleZh": "45 秒一镜到底穿过装饰艺术风爵士酒廊",
+      "category": "longtake",
+      "author": {
+        "name": "Arvin",
+        "handle": "Arvin010717",
+        "url": "https://x.com/Arvin010717"
+      },
+      "sourceUrl": "https://x.com/Arvin010717/status/2130023143310020615",
+      "publishedAt": "2026-12-07T19:34:25Z",
+      "prompt": "[STYLE LOCK]\n① Cinematic live-action European luxury jazz-lounge thriller, 35mm anamorphic Hollywood film look, 16:9 widescreen framing, naturalistic 24fps film cadence.\n② Grounded ultra-high-budget Art-Deco architectural realism, fluted brushed-brass columns, ornate geometric railings, tiered crystal chandeliers, dark walnut and polished emerald-green marble surfaces, rich silk, velvet, and tuxedo fabrics, natural matte pore-level skin texture.\n③ Rich nocturnal warm-gold tungsten and deep emerald-teal nocturnal color palette, subtle Kodak Vision3 500T film grain, lush filmic contrast with clean highlights.\n④ Single uninterrupted fluid crane-to-Steadicam continuous camera movement for the entire 45 seconds gliding along the upper mezzanine, plunging vertically past railings and chandelier down into the crowded hall, weaving past guests and waiters, and surging through a parting crowd gap to the bar, strictly zero hard cuts, zero jump cuts, zero dissolves.\n⑤ Lighting Authority: Match the exact nocturnal Art-Deco illumination, color temperature, and warm-cool atmosphere of @场景_欧陆鎏金双层爵士酒廊_空镜.jpg throughout the entire 45-second continuous take. Warm golden practical light from the mezzanine sconces and central tiered crystal chandelier sculpts the platinum-blonde hair and flowing ivory-white silk gown of 维多利亚 against the dark-suited escort on the upper balcony; as the camera plunges downward into the bustling main lounge, rich warm chandelier spill blends with cool deep emerald-teal shadows across tuxedoed guests; at the rear curved cocktail bar, warm amber backlight from the illuminated liquor shelves creates a crisp golden rim highlight along the wavy dark brown hair, jawline, and deep caramel velvet shoulders of 丹尼尔. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the bar props strictly using the jazz lounge's practical nocturnal lighting.\n⑥ Realistic Western adult actor facial bone structures and sharp restrained micro-expressions, zero plastic smoothing, zero artificial beauty filter.\n⑦ Authentic physical gravity on crane descent, flowing silk cape motion, bustling gala passersby parallax, smooth whiskey glass set-down, and crisp card slide across polished marble.\n⑧ Dialogue delivered in poised, grounded natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting solely through eyes, brow, and composed posture.\n[参考图锚定]\n- @[图片 1](image_1) ：欧陆复古 Art-Deco 双层挑高爵士酒廊的二楼拉丝铜柱回廊、雕花铜栏杆、多层水晶吊灯、一楼下沉爵士舞台与远端翡翠大理石背光吧台的建筑结构与夜间冷暖光色权威参考（仅锁定建筑空间与光色，camera angle defined by the shot text only）。\n- @[图片 3](image_3)：欧美铂金金发女掌舵人维多利亚（38岁）的面部身份、复古侧分波浪铂金低盘发、灰蓝眼眸、象牙白垂坠真丝长礼服与同色长披肩、左腕祖母绿宽镯与象牙白高跟鞋外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。\n- @[图片 2](image_2)：欧美男对家丹尼尔（41岁）的面部身份、微卷深棕背头、克制短胡茬、灰绿眼眸、深焦糖棕丝绒单排扣晚礼西装、敞领黑色真丝衬衫、炭黑西裤与左腕精钢表外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。\n- @[图片 4](image_4)：吧台桌面哑光黑金属镶暗红烫金徽章贵宾黑卡与厚底棱面水晶威士忌低球杯（内含单块方冰与琥珀酒液）的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按酒廊实景环境受光，camera angle defined by the shot text only）。\n[GEO场景地板锁]\n- 整条 45 秒视频严格发生在同一座双层挑高的欧陆复古 Art-Deco 鎏金爵士酒廊内：上方北侧为带拉丝黄铜圆柱与几何雕花铜栏杆的二楼环绕回廊（尽头通向私人包厢拱门），中央挑空处垂挂多层暖金水晶大吊灯，下方一楼宽阔大厅中央设有低矮圆形爵士乐队演奏台（三名黑西装乐手演奏萨克斯、低音提琴与鼓刷），周围满布穿深黑晚礼服与深绿丝绒长裙的交谈宾客，大厅南端是一张长条弧形翡翠大理石吧台，吧台后方是高耸的玻璃酒架。\n[空间与站位声明]\n- 立体双层动线与接力关系：0.0s–9.5s 维多利亚居中（象牙白长礼服在深色人群中醒目凸显），前方由一名穿黑领结燕尾服的酒廊领班经理引导、后方紧随两名穿笔挺黑西装的随行，沿二楼回廊自左向右优雅前行；9.5s–18.5s 维多利亚一行拐入二楼右上角包厢门，摄影机脱离二楼沿垂直弧线越过铜栏杆、斜擦水晶吊灯俯冲降落至一楼人眼高度；18.5s–27.5s 领班经理自弧形楼梯疾步走下穿过一楼热闹人群向右赶向吧台方向，摄影机横移跟拍经理穿梭宾客；27.5s–45.0s 领班离画后，前景宾客向两侧微让出一条笔直缝隙，摄影机笔直高速前推直抵弧形翡翠大理石吧台右侧，锁定斜坐于高脚凳、面朝大厅一侧的丹尼尔。\n- 六重前景实体遮挡与穿行人物清单：0.0s–1.4s 二楼近距拉丝黄铜圆柱遮挡滑出；3.0s–9.0s 连续三根拉丝黄铜竖柱与雕花铜栏杆在前景有节奏横掠；11.5s–14.0s 多层水晶吊灯璀璨边缘自前景斜擦掠过；20.5s–21.4s 1 名高举银托盘满载香槟杯的黑马甲侍者自右向左近距横穿前景；24.0s–25.2s 1 对举杯谈笑的晚礼服男女自左向右近距擦过前景；27.8s–29.5s 前景两名宾客向左右各退半步让出中央通道；42.5s–44.5s 1 名侍者肩背极轻划过画右边缘。\n- 核心道具连续轨迹：32.0s–38.2s 丹尼尔坐于吧台前，左手轻转厚底水晶威士忌低球杯后平稳放回翡翠大理石台面，右手食指与中指按住身旁的暗红烫金贵宾黑卡，于 38.5s 顺着光滑大理石台面向左前方轻推两寸滑向酒保方向，停稳在吧台显眼处直至 45.0s。\nCLIP — 鎏金爵士夜·双层回廊俯冲（45秒·原生一镜到底·全程零硬切）\n单镜连续拍摄总指令：本片为完整一条 45.0 秒原生一镜到底三维电影长镜头（ONE single continuous uninterrupted 45-second crane-to-Steadicam multi-tier tracking shot, zero hard cuts, zero shot edits, zero dissolves）。固定 35mm 变形宽银幕镜头、T2.8 电影浅景深，摄影机由二楼铜柱遮挡侧跟起手，垂直俯冲越过雕花栏杆与水晶吊灯直降一楼，穿行香槟侍者与礼服宾客接力跟拍，最后借人群分开缝隙高速前推精准刹停锁死吧台男主，无缝串联以下五个连续演进阶段：\n【连续阶段一｜0.0s–9.5s｜二楼拉丝铜柱遮挡滑出 → 侧跟象牙白礼服维多利亚穿柱廊｜35mm变形宽银幕，T2.8，物距2.2m→2.8m】\n前景：0.0s 起幅画面左半侧被一根紧贴镜头的拉丝黄铜竖柱虚焦遮挡，前 1.4 秒摄影机向右平滑滑出柱后；3.0s–9.0s 二楼边缘的几何雕花铜栏杆与另外两根拉丝铜柱随侧跟依次在最前景虚焦横掠而过，建立强烈节奏感。\n焦点：维多利亚身着象牙白垂坠真丝长礼服配飘逸长披肩，步态从容笔直，由一名穿黑领结的领班经理在前低身引路、两名黑西装随行紧跟半步，沿二楼鎏金回廊自左向右优雅行进；前 3.0 秒纯画面步履呼吸，3.2s 维多利亚目视前方、下巴微抬，冷静低缓用英文交代领班：\"Clear the private box. Keep the music playing.\" 领班嘴唇自然闭合立刻微微颔首加快半步，维多利亚一行在 8.8s 优雅拐入二楼右端深色木雕包厢拱门。\n背景：二楼深祖母绿绒布墙面、暖金复古壁灯与暗金几何雕花拱门随稳定侧跟丝滑后移。\n【连续阶段二｜9.5s–18.5s｜脱离二楼越过雕花栏杆 → 斜擦水晶吊灯陡然垂直俯冲展开双层大厅｜35mm变形宽银幕，T2.8，物距2.8m→7.5m→4.5m】\n前景：9.5s 摄影机骤然放开二楼包厢入口，紧贴雕花黄铜栏杆顶沿凌空向下流畅俯冲；11.5s–14.0s 中央多层璀璨水晶吊灯的晶莹棱边自画面右上角近距虚焦斜擦掠过前景，制造令人屏息的三维垂直坠落纵深感。\n焦点：单镜连贯平滑降落，整座双层挑高的鎏金爵士酒廊大厅在镜头中轰然全景展开——中央下沉圆台爵士乐队正沉醉演奏铜管萨克斯与低音提琴，满场身着黑燕尾服与深绿、酒红丝绒晚礼服的宾客摇曳交谈举杯，流光溢彩；16.5s 摄影机流畅降抵一楼人眼高度，顺势向右平稳横摇切入地面跟拍动势。\n背景：一楼深胡桃木墙板、远端高耸的翡翠大理石弧形吧台与二层环绕铜栏杆共同构成宏阔奢华的立体空间。\n【连续阶段三｜18.5s–27.5s｜落地接力横移跟拍疾步领班 → 香槟侍者与礼服宾客接连横穿前景遮挡｜35mm变形宽银幕，T2.8，物距3.2m→2.4m】\n前景：20.5s–21.4s 一名高举银托盘满载香槟杯的黑马甲侍者自画右向左近距离横穿前景，晶莹香槟杯与肩背虚焦刷过画幅 0.9 秒；24.0s–25.2s 一对举杯谈笑的晚礼服男女自画左向右近距离擦身横过前景，深色丝绒礼服轮廓扫过镜头 1.1 秒随即清空。\n焦点：18.5s 镜头稳稳接住刚从弧形大理石楼梯疾步走下的黑领结领班经理，紧贴其侧前方横移穿梭在热闹酒廊人群之中；经理步履匆忙、神色紧绷，22.0s 穿过香槟侍者间隙的瞬间侧身向身旁一名穿白衬衫黑马甲的酒保压低嗓音急促用英文喊道：\"Sterling's upstairs—tell the bar to hold the reserve bottle!\" 酒保点头转身，领班经理随即于 27.0s 快步转出画右。\n背景：中央爵士演奏台铜管乐手、摇曳宾客群像与远端弧形翡翠大理石吧台的玻璃酒架在流畅横移中呈现饱满电影浅景深虚化。\n【连续阶段四｜27.5s–36.5s｜人群缝隙豁然分开 → 镜头高速流畅前推直穿大厅锁死吧台男主丹尼尔｜35mm变形宽银幕，T2.8，物距4.8m→1.4m】\n前景：27.8s–29.5s 前景两名举杯交谈的燕尾服宾客恰好相视一笑向左右各退半步，在密集人群中让出一条清晰笔直的视觉夹道，两人的虚焦肩背分别掠向画左与画右边缘。\n焦点：摄影机敏锐抓住这一通道缝隙，在零中断连续运动中流畅加速笔直前推，穿过宾客夹道一路丝滑疾驰直奔远端翡翠大理石吧台！景别在 8 秒内自人群大厅中全景一路平滑压紧至弧形吧台右侧的侧 45° 中近景——身穿深焦糖棕丝绒晚礼西装的丹尼尔正神态松弛地斜坐于高脚凳上，左手轻转厚底水晶威士忌低球杯，神情淡定从容，嘴角挂着一丝似有若无的冷静弧度。\n背景：吧台后方高耸通透的琥珀色玻璃酒架与错落摆放的复古水晶酒瓶在极浅景深中化为璀璨柔美的焦外圆斑。\n【连续阶段五｜36.5s–45.0s｜吧台一米处平滑刹停近景 → 轻推暗红烫金黑卡＋3.7秒仰望二楼静默收束｜35mm变形宽银幕，T2.8，物距1.4m→1.15m】\n前景：画左底角虚焦的翡翠大理石吧台边缘与一只高脚香槟杯稳稳压住前景；42.5s–44.5s 一名侍者深色西装肩背极轻划过画右边缘留出片场呼吸。\n焦点：36.5s 摄影机在丹尼尔身侧一米处精准丝滑减速刹停于极具压迫与魅力的吧台近景。丹尼尔从容不迫地左手把水晶威士忌杯平稳放回翡翠大理石台面，右手食指与中指轻轻按住身旁的暗红烫金贵宾黑卡，于 38.2s 顺着光滑大理石台面向左前方优雅推出两寸滑向酒保方向，同时用磁性低沉的欧美男声从容吐出英文：\"No need to hold it. Send the bottle up to her box—on my tab.\" 41.3s 台词完毕后进入整整 3.7 秒彻底无台词纯画面呼吸：丹尼尔嘴唇自然闭合，慢条斯理仰起头、眼神锋利带笑精准望向二楼鎏金包厢方向，眉尾极轻微一挑，单镜平稳定格呼吸至 45.0s 自然收尾。\n背景：琥珀色璀璨玻璃酒架与远方大厅摇曳的宾客及暖金吊灯柔美虚化，层次通透高级。\n[BGM & 声音设计]\n- 现场音乐与立体流动环境声（全片主体，极富双层空间真实感）：一楼中央乐队现场演奏的优雅低沉复古爵士乐（柔缓铜管萨克斯主奏＋沉稳拨弦低音提琴＋细密爵士鼓刷沙沙声）贯穿全片并随摄影机空间高低真实改变声场——0.0s–9.5s 在二楼回廊偏克制带轻微厅堂混响，9.5s–18.5s 垂直俯冲下大厅瞬间音乐与宾客低沉谈笑、香槟杯轻碰声自然扑面饱满展开，27.5s–36.5s 极速穿人群逼近吧台时周遭人声随距离流畅收束；37.0s 厚底水晶威士忌杯轻放翡翠大理石台面的一声厚重清脆磕响；38.5s 金属黑卡滑过大理石台面的短促利落轻擦声。\n- 英文对白精准时间轴（自然精致欧美成年男女声线，口型精准同步）：\n  - `0.0s–3.2s`：无台词，仅二楼细高跟清脆步履声、衣袂轻响与楼下隐约爵士铜管声；\n  - `3.2s–6.1s` 维多利亚（冷冽高贵欧美成熟女声）：\"Clear the private box. Keep the music playing.\"\n  - `22.0s–25.2s` 领班经理（焦灼压低欧美男声）：\"Sterling's upstairs—tell the bar to hold the reserve bottle!\"\n  - `38.2s–41.3s` 丹尼尔（磁性松弛低沉欧美男声）：\"No need to hold it. Send the bottle up to her box—on my tab.\"\n  - `41.3s–45.0s`：彻底无台词，仅留柔缓爵士萨克斯长音余韵、细密鼓刷声与远处零星酒杯轻碰声。\n- 配乐纪律：全部音乐均由现场一楼爵士乐队真实发声，不另叠吵杂罐头配乐，确保高级电影感与人声绝对清晰。\n[NEGATIVE]\nhard cuts, jump cuts, shot edits, scene transitions, split screen, camera cutting to another angle, characters looking directly at the camera, lens stare, neutral grey studio background, white panel dividing lines, flat studio lighting, extra white fill light on faces, plastic airbrushed skin, weapons, swords, knives, blood, violence, fighting, Japanese kimono, yellow tracksuit, neon club strobe lights, copyrighted movie character likeness, floating or disappearing metal VIP card, mutated hands or extra fingers, sudden teleporting guests, pressed lips, lip biting, exaggerated theatrical gestures, shaky handheld jitter, subtitles, text overlays, watermarks.",
+      "promptSourceUrl": "https://x.com/Arvin010717/status/2130023143310020615",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130023143310020615-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130023143310020615-video.mp4",
+      "durationSeconds": 45.07
+    },
+    {
+      "id": "alin-zone-287228",
+      "title": "90s Hong Kong gangster one-take: back alley, kitchen, nightclub",
+      "titleZh": "90 年代港片黑帮一镜到底：后巷、厨房、夜总会",
+      "category": "longtake",
+      "author": {
+        "name": "阿蔺A-Lin",
+        "handle": "alin_zone",
+        "url": "https://x.com/alin_zone"
+      },
+      "sourceUrl": "https://x.com/alin_zone/status/2130517055594287228",
+      "publishedAt": "2026-12-09T04:17:03Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130517055594287228-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130517055594287228-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "viniai-994785",
+      "title": "Dark fantasy war: armies, a field of swords and a lone traveler",
+      "titleZh": "黑暗奇幻战场：大军、剑冢与孤身旅人",
+      "category": "film",
+      "author": {
+        "name": "Vini",
+        "handle": "Viniai_",
+        "url": "https://x.com/Viniai_"
+      },
+      "sourceUrl": "https://x.com/Viniai_/status/2130710522135994785",
+      "publishedAt": "2026-12-09T17:05:49Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130710522135994785-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130710522135994785-video.mp4",
+      "durationSeconds": 40.04
+    },
+    {
+      "id": "panterra0x-024717",
+      "title": "Barroom standoff acting test with a stack of cash",
+      "titleZh": "酒馆对峙表演测试，桌上一叠现金",
+      "category": "voice",
+      "author": {
+        "name": "Evan Schindler",
+        "handle": "Panterra0x",
+        "url": "https://x.com/Panterra0x"
+      },
+      "sourceUrl": "https://x.com/Panterra0x/status/2130679981760024717",
+      "publishedAt": "2026-12-09T15:04:28Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130679981760024717-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130679981760024717-video.mp4",
+      "durationSeconds": 30.04,
+      "note": "The author first tried Wan 3.0 by mistake, then reran on HappyWan; this is the HappyWan clip."
+    },
+    {
+      "id": "azed-ai-347978",
+      "title": "White Warrior vs Dark Lord on a collapsing bridge (35s, hand-drawn look)",
+      "titleZh": "崩塌桥上的白衣战士对黑暗君主（35 秒手绘风）",
+      "category": "anime",
+      "author": {
+        "name": "Amira Zairi",
+        "handle": "azed_ai",
+        "url": "https://x.com/azed_ai"
+      },
+      "sourceUrl": "https://x.com/azed_ai/status/2130664303418347978",
+      "publishedAt": "2026-12-09T14:02:10Z",
+      "prompt": "Prompt:\n\nThe White Warrior and the Dark Lord are already trading blows when the film opens. The Dark Lord drives the warrior down a collapsing bridge, and every clash sends a pulse of shadow closer to the fortress gate. The warrior fights back toward the bell tower, draws the Dark Lord into an aerial clash against the bronze bell, then has one heartbeat to finish the duel before his shadow armor reforms.\n\nSet the duel on a shattered stone bridge beneath a crimson eclipse. The fortress gate is behind the White Warrior, and a cracked arch holds a giant bronze bell above the bridge midpoint. Keep these landmarks visible in the wider shots so the audience can follow the fight as it moves from the bridge deck up to the bell and back down.\n\nThe White Warrior wears ivory armor over a black underlayer, with a torn white half-cape and a straight silver sword. The Dark Lord wears obsidian armor with a narrow red visor, carrying a broad black sword that sheds liquid shadow. Keep both designs and weapons consistent across the cuts.\n\nUse hand-drawn anime action with sharp poses, brief impact frames, and weighty collisions. The Dark Lord’s blows send slabs of stone tumbling into the ravine. The White Warrior’s silver blade draws thin white arcs through the heavier black effects. Keep the two fighters visible through the sparks and debris. Carry motion across cuts, with each new angle picking up the previous exchange.\n\nShot 1 | 00:00–00:02 | Ground-level tracking shot\nOpen on steel already colliding. The Dark Lord bears down on the White Warrior’s silver blade and drives the warrior backward across the bridge. Track inches above the stone as both boots carve through grit and a crack races alongside them. The ivory armor fills the frame just before the next blow hits.\n\nShot 2 | 00:02–00:05 | Fast lateral tracking wide\nThe White Warrior breaks away and surges back in. The blades meet three times as both fighters race along the parapet. The first clash spits sparks, the second bends the railing outward, and the third sends a black pulse racing down the bridge toward the fortress.\n\nShot 3 | 00:05–00:08 | Low chase camera beside the parapet\nThe Dark Lord’s next swing shears a section of railing free. The White Warrior jumps onto the falling slab, rides it for a fraction of a second, then springs back onto the bridge and meets the black blade in midair. The slab drops out of frame. In the distance, the first pair of gate lanterns goes dark.\n\nShot 4 | 00:08–00:11 | Tight orbit around the blade lock\nThe fighters land chest to chest with their swords crossed. The Dark Lord’s red visor burns inches from the warrior’s face. “Every blow feeds it,” he says. He forces the silver blade down and hurls the warrior across the stones. The shadow pulse from their last clash keeps advancing behind them.\n\nShot 5 | 00:11–00:14 | Low reverse tracking shot\nThe White Warrior slides backward on one knee, sparks pouring from the silver sword as it scrapes the deck. The Dark Lord rushes through the sparks and brings his blade down. The warrior twists aside as the impact cracks the base of the bell arch. Above them, the bronze bell swings into view.\n\nShot 6 | 00:14–00:17 | Fast tilt into a vertical follow\nThe warrior catches the moving bell in their eyeline and vaults onto the broken arch. The Dark Lord follows immediately. Their swords meet twice on the slanted masonry as they climb. On the second impact, the entire support splits away beneath their feet.\n\nShot 7 | 00:17–00:20 | Wide aerial side view\nBoth fighters leap from the collapsing arch. The White Warrior rises past the bell’s bronze rim, cape whipping across the eclipse. The Dark Lord shoots up through a plume of black ink and catches them in the air. Show their crossed swords and the bell together as the broken arch falls away below.\n\nShot 8 | 00:20–00:23 | Tight side angle on the bell and both blades\nThe Dark Lord drives his black sword into the silver blade. The White Warrior turns with the impact, bringing the silver blade crashing into the bronze rim. Hold one white impact frame. Then the bell swings hard, the score drops out, and a deep bronze note shakes the entire bridge.\n\nShot 9 | 00:23–00:26 | Wide fall with both fighters\nFollow the duel downward. The golden sound ring overtakes the shadow wave just short of the fortress gate and tears the Dark Lord’s armor away in black ribbons. He swings again as he falls. The White Warrior meets the strike, and the collision sends both fighters crashing onto separate sections of the bridge.\n\nShot 10 | 00:26–00:29 | Fast ground-level push\nThe Dark Lord is already rising. Black strands crawl back over his shoulders as he charges. The White Warrior bursts through the settling dust to meet him. The first clash chips the black blade. The second knocks fragments off its edge. Their boots skid toward the widening break in the bridge.\n\nShot 11 | 00:29–00:32 | Tight impact frame into a medium two-shot\nThe Dark Lord’s crown of shadow is almost whole again when the swords meet a third time. A single white flash splits the black blade into ember-like shards. The half-formed armor collapses into ash. The Dark Lord drops to one knee, gripping the empty hilt. The White Warrior’s sword stops just above the stone.\n\nShot 12 | 00:32–00:35 | Fast pullback settling into a wide\nThe bridge section behind the warrior finally gives way. As stone falls into the ravine, the fortress lanterns flare back to life and the gates swing open. Hold the kneeling Dark Lord, the warrior still standing, and the bronze bell swaying above the broken span. Its note outlasts the falling stone.\n\nKeep both fighters moving through the bell sequence. The warrior sees the bell during an attack, climbs while exchanging blows, and keeps fighting as they fall. Use tight cuts for the exchanges and wider frames for the airborne clash, the golden ring, and the final reveal. Build the sound around steel, stone, and breath. Give the bell one clear beat without music, then bring the percussion back for the last three clashes. Use only the Dark Lord’s scripted line, with no narration, subtitles, or title cards.",
+      "promptSourceUrl": "https://x.com/azed_ai/status/2130664316424831442",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130664303418347978-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130664303418347978-video.mp4",
+      "durationSeconds": 35.04,
+      "note": "The prompt is from the author's own reply to the post."
+    },
+    {
+      "id": "zkgoudan-184261",
+      "title": "Found-footage giant cat attack on a city",
+      "titleZh": "伪纪录片风巨猫袭城",
+      "category": "film",
+      "author": {
+        "name": "李狗蛋3.0 🔶",
+        "handle": "zkgoudan",
+        "url": "https://x.com/zkgoudan"
+      },
+      "sourceUrl": "https://x.com/zkgoudan/status/2130140882838184261",
+      "publishedAt": "2026-12-08T03:22:17Z",
+      "prompt": "Found footage monster attack. A giant monster smashes skyscrapers in a big city while panicked people scatter and run past the handheld camera in smoke and dust. Helicopters fire rockets, tanks shoot and soldiers fire from the streets, and the chaos escalates through fast cuts.",
+      "promptSourceUrl": "https://x.com/zkgoudan/status/2130140985284051396",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130140882838184261-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130140882838184261-video.mp4",
+      "durationSeconds": 45.03,
+      "note": "The prompt is from the author's own reply to the post."
+    },
+    {
+      "id": "xiemaimai610-102089",
+      "title": "Elven swordswoman fantasy battle at 1080p",
+      "titleZh": "精灵剑士奇幻战斗，1080P 直出",
+      "category": "anime",
+      "author": {
+        "name": "谢麦麦",
+        "handle": "Xiemaimai610",
+        "url": "https://x.com/Xiemaimai610"
+      },
+      "sourceUrl": "https://x.com/Xiemaimai610/status/2130459691407102089",
+      "publishedAt": "2026-12-09T00:29:07Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130459691407102089-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130459691407102089-video.mp4",
+      "durationSeconds": 44.07,
+      "note": "The author notes the straw hat appears and disappears because of an input mistake. Generation took about 50 minutes at 1080p."
+    },
+    {
+      "id": "arvin010717-309088",
+      "title": "One-take from a clapperboard through a backstage set to an ocean-liner deck",
+      "titleZh": "从场记板出发，穿过片场后台到邮轮甲板的一镜到底",
+      "category": "longtake",
+      "author": {
+        "name": "Arvin",
+        "handle": "Arvin010717",
+        "url": "https://x.com/Arvin010717"
+      },
+      "sourceUrl": "https://x.com/Arvin010717/status/2130146636043309088",
+      "publishedAt": "2026-12-08T03:45:08Z",
+      "prompt": "[STYLE LOCK]\nTRUE SINGLE CONTINUOUS UNBROKEN ONE-TAKE SHOT, ZERO cuts, ZERO edits, ZERO jump cuts, 16:9 widescreen, 35mm vintage 1950s Technicolor Hollywood cinema film grain, lush tactile backstage set craftsmanship. Lighting Authority: moody blue-amber nocturnal Paris streetlamp soundstage transitioning continuously through heavy red-warning iron soundproof doors into brilliant sunlit golden California studio backlot afternoon, then diving cleanly into velvety cobalt-blue starlit ocean-liner deck spotlights inside Stage Two, authentic classic matte film skin textures.\n[视觉设定锚定]\n- 年轻副导演丹尼（28岁美国白人男性，微乱复古背头，卷袖浅蓝牛津衬衫与深灰背带裤，脖挂秒表，右手紧捏两张粉红色修改剧本纸）\n- 黄金年代女主演伊芙琳（33岁白人女性，波浪金卷发，华贵深酒红丝绒露背晚礼服长裙，戴白色长肘丝手套）\n- 满场活人片场群像：推摄影轨道车的机械师、举长杆话筒录音助理、抬遮旗板技师、加州大道上说笑走过的西部牛仔群演、雪白水手服歌舞片群演、骑三轮单车送胶片铁盒信差，以及二号棚内数十名忙着补妆站位的经典好莱坞剧组人员。\n- 场景：1950年代好莱坞片场，单镜贯通三座迥异世界——一号棚“雨夜巴黎街头”、艳阳加州棕榈树片场大道、二号棚“夜幕大西洋豪华游轮甲板”。\n[空间与站位声明]\n摄影机一镜到底自一号棚场记板划出紧跟丹尼穿行剧组人流，推开厚重隔音铁门跨越阳光大道与年代群演，穿二号棚黑帘步入游轮甲板后丝滑交接给女主演伊芙琳迎向开机刹那。\nCLIP — 好莱坞黄金年代跨棚穿越（44秒｜真·一镜到底，全程单镜零剪辑）\n阶段一（0–9s｜中近景→中景｜28mm斯坦尼康自场记板打板滑出）：前景：虚化黑白经典木质场记板在镜头前咔哒一合迅速抽离画左，两名抬木质遮旗板的片场技师快步横穿前景。焦点：一号棚“雨夜巴黎石板街”布景内细雨刚停，副导演丹尼从打字员手里抓起两张粉红改稿纸转身小跑，绕过拉轨道车的机械师与推咖啡车茶水员，直奔棚角巨型铁皮隔音大门。背景：木支架撑起的巴黎咖啡馆假立面与铁壳碳弧大灯。末态：丹尼双手奋力推开双扇隔音铁门。\n阶段二（9–19s｜中全景｜斯坦尼康穿出铁门踏入灿烂加州阳光大道）：前景：虚化厚重灰色隔音门板擦过两侧，迎面骑三轮单车运胶片铁盒的片场信差铃声叮当横穿前景。焦点：瞬间从暗夜巴黎跨入烈日加州棕榈树露天大道，丹尼高举粉红剧本纸疾走，身边装扮迥异的各路片场群像川流不息——三名穿流苏皮衣提咖啡的西部牛仔群演迎面走过，五名穿雪白海军水手服的歌舞片演员谈笑横穿路口，推满复古礼帽滚架的服装主管紧跟着掠过右侧。背景：刷着“STAGE 2”的米白棚墙与高大加州棕榈树。末态：丹尼闪身钻入二号棚边门与厚黑遮光帘。\n阶段三（19–28s｜中景｜斯坦尼康穿帘闯入二号棚夜幕游轮甲板）：前景：虚化双层厚黑遮光帘被掀开掠过，扛三脚架摄影助理擦肩横穿过去。焦点：踏入全新实景天地——二号棚内搭建着一整艘双层白色大西洋豪华游轮甲板与挂满细密微点装饰的深蓝天幕布景，数十名燕尾服与晚礼服群演正在站位，丹尼低头钻过摇臂吊杆下方，在补妆师与场务缝隙中穿行至甲板栏杆正中。背景：深蓝天幕前白色游轮烟囱与救生艇模型。末态：丹尼微喘停在酒红丝绒礼服女主演伊芙琳身旁。\n阶段四（28–36s｜中近景｜斯坦尼康丝滑交接锁住女主演）：前景：虚化化妆师举粉扑最后轻点伊芙琳肩头迅捷退离画左。焦点：丹尼把两张粉红纸塞进伊芙琳白手套，喘气急促低语：\"New ending. Two lines.\" 镜头顺势甩离退入暗处的丹尼，稳稳接力环绕至伊芙琳正斜45度；她垂眸飞速扫完新词，眼底骤聚深情笃定，干脆把纸交回场记，优雅扶住白色游轮木栏杆。背景：摇臂摄影机推近到位，所有场务与技师齐撤甲板边沿。末态：整座沸腾嘈杂的二号大棚骤停一切动作。\n阶段五（36–44s｜近景→缓拉中景｜斯坦尼康稳停捕捉入戏瞬间）：前景：虚化甲板栏杆白漆与深蓝天幕虚化圆斑。焦点：远处传来导演通过铁皮喇叭沉稳洪亮的指令：\"Quiet on set! Action!\" 数十名摄制组成员在一秒内彻底鸦雀无声；就在那片绝对安静里，伊芙琳放松的肩线微沉，眼眶刹那泛起晶莹动人的泪意，缓缓转首望向深蓝布景绘出的浩瀚大海，彻底活成了银幕戏中人。背景：深蓝画布夜空幕布与屏息守在布景边凝视她的整个剧组。末态：单镜平稳定格于电影魔法诞生瞬间。\n[BGM & 声音设计]\n三层截然不同的真实空间声景转场：0–9秒一号棚闷响回声、场记板清脆咔哒与轨道隆隆；9–19秒推铁门瞬间涌入加州午后蝉鸣、单车叮铃与牛仔水手群演热烈笑语；19–28秒穿帘入二号棚立刻转为宽广剧组调度低语与高跟鞋踏木甲板声；28秒副导演喘气递词清晰自然；37秒铁皮喇叭一声\"Action!\"落定后全棚杂音清空，一缕极其细腻温润的经典黄金年代弦乐独奏悄然浮起托住最后6秒。\n[NEGATIVE]\ncuts, edits, jump cuts, dissolves, modern LED screens, smartphones, cartoon, anime, CGI look, blurry, extra fingers, text, subtitles, watermark, flat artificial lighting, plastic skin.",
+      "promptSourceUrl": "https://x.com/Arvin010717/status/2130146636043309088",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130146636043309088-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130146636043309088-video.mp4",
+      "durationSeconds": 44.06
+    },
+    {
+      "id": "chengzilhy-108174",
+      "title": "Imperial palace comedy short, images made with Nano Banana 3",
+      "titleZh": "皇宫喜剧短片《皇宫外传》，Nano Banana 3 出图",
+      "category": "film",
+      "author": {
+        "name": "小宇Chengzi",
+        "handle": "Chengzilhy",
+        "url": "https://x.com/Chengzilhy"
+      },
+      "sourceUrl": "https://x.com/Chengzilhy/status/2130481617064108174",
+      "publishedAt": "2026-12-09T01:56:14Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130481617064108174-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130481617064108174-video.mp4",
+      "durationSeconds": 39.51,
+      "note": "Source images made with Nano Banana 3; video made with HappyWan on Higgsfield."
+    },
+    {
+      "id": "wquguru-465116",
+      "title": "Tongue-out meme: HappyWan vs Seedance 2.5 Flash",
+      "titleZh": "吐舌头梗：HappyWan 对比 Seedance 2.5 Flash",
+      "category": "comparison",
+      "author": {
+        "name": "WquGuru",
+        "handle": "wquguru",
+        "url": "https://x.com/wquguru"
+      },
+      "sourceUrl": "https://x.com/wquguru/status/2130524862133465116",
+      "publishedAt": "2026-12-09T04:48:05Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130524862133465116-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130524862133465116-video.mp4",
+      "durationSeconds": 24.12,
+      "note": "Side-by-side: HappyWan on top, Seedance 2.5 Flash below."
+    },
+    {
+      "id": "leo114119-326038",
+      "title": "30-second 3D ink-wash fight: a spearman and stone lions",
+      "titleZh": "30 秒三维水墨打斗：长枪少年对石狮",
+      "category": "film",
+      "author": {
+        "name": "LeoChenX",
+        "handle": "leo114119",
+        "url": "https://x.com/leo114119"
+      },
+      "sourceUrl": "https://x.com/leo114119/status/2130114313411326038",
+      "publishedAt": "2026-12-08T01:36:42Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130114313411326038-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130114313411326038-video.mp4",
+      "durationSeconds": 26.6
+    },
+    {
+      "id": "arvin010717-501263",
+      "title": "35-second one-take through a fine-dining kitchen",
+      "titleZh": "35 秒一镜到底穿过高级餐厅后厨",
+      "category": "longtake",
+      "author": {
+        "name": "Arvin",
+        "handle": "Arvin010717",
+        "url": "https://x.com/Arvin010717"
+      },
+      "sourceUrl": "https://x.com/Arvin010717/status/2130157716769501263",
+      "publishedAt": "2026-12-08T04:29:10Z",
+      "prompt": "[STYLE LOCK]\nTRUE SINGLE CONTINUOUS UNBROKEN ONE-TAKE SHOT, ZERO cuts, ZERO edits, ZERO jump cuts, 16:9 widescreen, 35mm cinema film grain, lush tactile culinary steam and brass reflections. Lighting Authority: bright bustling stainless-steel overhead fluorescent kitchen hoods with warm copper pan fire transitioning continuously through swinging mahogany double doors into cozy warm candlelit amber jazz dining room lighting, authentic matte skin texture.\n[视觉设定锚定]\n- 行政主厨马特奥（45岁意裔美国男性，微卷沾汗黑发，卷袖洁白双排扣主厨服与深蓝围裙，右手持细银镊）\n- 传菜侍者里奥（27岁白人男性，整齐棕短发，笔挺白衬衫黑领结与长黑围裙）\n- 挑剔老食评家埃莉诺（67岁白人女性，银白波浪短发，酒红羊绒披肩，戴金丝圆框眼镜，桌摊黑皮笔记本）\n- 满场活人群像：热火朝天的帮厨、端高叠白瓷盘穿行的学徒、小跑传菜员，以及爵士餐厅内四十余名举杯欢谈的盛装百老汇食客与端酒女侍。\n- 场景：曼哈顿老牌法式爵士餐厅蒸汽腾腾的不锈钢铜锅后厨、圆窗双向红木弹簧门、红木烛台爵士主厅。\n[空间与站位声明]\n摄影机一镜到底自铜锅架下穿出锁住主厨马特奥装盘，借敲铜铃无缝交接给传菜侍者里奥，紧跟其踢开双向弹簧门穿行满座主厅至靠窗四号桌老食评家身前。\nCLIP — 纽约百老汇后厨晚高峰传菜（35秒｜真·一镜到底，全程单镜零剪辑）\n阶段一（0–8s｜中近景→中景｜28mm斯坦尼康自悬挂铜锅下方穿出）：前景：虚化亮泽悬挂铜锅自画顶滑离，紧接着端高叠白瓷盘的围裙学徒贴近前景快步横穿遮挡后闪开。焦点：白气缭绕后厨灶台前帮厨高声递锅，主厨马特奥沉着持银镊夹起嫩绿香草叶稳落香煎干贝主菜顶端，左手扣上圆顶亮银菜罩。背景：长排纸质点菜单与来回穿梭的忙碌厨师群。末态：马特奥推银盘到台沿，利落拍响黄铜传菜铃。\n阶段二（8–15s｜中景｜斯坦尼康丝滑接力侍者里奥）：前景：虚化端热汤碗快跑帮厨擦过画右角形成遮挡。焦点：马特奥拍铃高喊：\"Service! Table four, go!\" 镜头保持顺滑推轨无缝接力迈步接盘的里奥；里奥单手高托银罩大盘举至肩侧，脚下生风侧身让过奔跑洗碗工，直奔红木双向弹簧门。背景：热浪翻腾的明亮不锈钢厨房。末态：里奥抬右脚干脆顶开沉重红木弹簧门。\n阶段三（15–22s｜中全景→中景｜斯坦尼康穿门完成明暗世界跨越）：前景：虚化红木弹簧门扇与黄铜圆窗框贴右缘呼啸掠过。焦点：跨出门槛瞬间，沸腾厨房被隔在身后，镜头与里奥步入爵士乐流淌的温暖复古主厅；两名结账晚礼服食客与托香槟杯女侍接连横穿前景，里奥稳托银盘在密集圆桌与人群缝隙间优雅穿行。背景：红木大方柱、暖黄台灯与远处小舞台吹萨克斯的乐手。末态：里奥绕过红木方柱走向靠窗四号圆桌。\n阶段四（22–29s｜中景→中近景｜斯坦尼康绕柱弧形转至桌前）：前景：虚化邻桌举杯谈笑男宾肩背短暂挡过画左。焦点：四号桌旁老食评家埃莉诺正神色冷淡合笔准备写差评；里奥沉稳走到桌侧躬身放下银盘，行云流水垂直揭开亮银圆顶菜罩，浓郁乳白热气袅袅升腾。背景：满座低语欢笑的百老汇盛装宾客。末态：里奥收罩臂弯后退半步平稳等待。\n阶段五（29–35s｜近景｜斯坦尼康缓推捕捉微表情变化）：前景：虚化白瓷盘缘与袅袅热气。焦点：埃莉诺银叉轻切送入口中细品，原本紧皱的眉心一秒后缓缓松展，镜片后严厉眼神悄然浮起真挚暖意，她抬头望向含笑的里奥轻点一下头，重新拔开黑钢笔帽落在纸页上。背景：窗外细雨百老汇剧院街景。末态：单镜稳收于老食评家由严转暖的微笑。\n[BGM & 声音设计]\n前15秒充满后厨交响——平底锅滋滋煎烤、瓷盘清脆叠放、厨师喊声与11秒清亮铜铃及英文喊菜；15秒踢开红木弹簧门合上闷响瞬间将厨房噪音压成远景，温润慵懒的现场萨克斯风与贝斯爵士乐、碰杯与柔和私语自然铺满大厅；26秒银罩揭起轻巧气声后，最后6秒钢琴爵士和弦温暖收束。\n[NEGATIVE]\ncuts, edits, jump cuts, dissolves, cartoon, anime, CGI game look, blurry, deformed hands, extra fingers, text, subtitles, watermark, flat artificial lighting, plastic skin.",
+      "promptSourceUrl": "https://x.com/Arvin010717/status/2130157716769501263",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130157716769501263-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130157716769501263-video.mp4",
+      "durationSeconds": 35.06
+    },
+    {
+      "id": "leo114119-737599",
+      "title": "Dream of the Red Chamber ensemble scene with seven or eight characters in frame",
+      "titleZh": "《红楼梦》群像戏：七八人同框",
+      "category": "film",
+      "author": {
+        "name": "LeoChenX",
+        "handle": "leo114119",
+        "url": "https://x.com/leo114119"
+      },
+      "sourceUrl": "https://x.com/leo114119/status/2130144838108737599",
+      "publishedAt": "2026-12-08T03:38:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130144838108737599-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130144838108737599-video.mp4",
+      "durationSeconds": 43.33
+    },
+    {
+      "id": "midori-tatsuta-978387",
+      "title": "Influencer-style music video with a Suno song",
+      "titleZh": "用 Suno 歌曲做的网红风 MV",
+      "category": "music",
+      "author": {
+        "name": "みどり🐲Midori Tatsuta",
+        "handle": "midori_tatsuta",
+        "url": "https://x.com/midori_tatsuta"
+      },
+      "sourceUrl": "https://x.com/midori_tatsuta/status/2130430114810978387",
+      "publishedAt": "2026-12-08T22:31:35Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130430114810978387-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130430114810978387-video.mp4",
+      "durationSeconds": 44.5,
+      "note": "Song generated with Suno; images made with Nano Banana 3; video made with HappyWan on Higgsfield."
+    },
+    {
+      "id": "liyue-ai-697092",
+      "title": "Same prompt on HappyWan, Seedance 2.5 and MAGI-2 (cyberpunk bike)",
+      "titleZh": "同提示词三模型对比：HappyWan、Seedance 2.5、MAGI-2（赛博摩托）",
+      "category": "comparison",
+      "author": {
+        "name": "李岳",
+        "handle": "liyue_ai",
+        "url": "https://x.com/liyue_ai"
+      },
+      "sourceUrl": "https://x.com/liyue_ai/status/2130283000298697092",
+      "publishedAt": "2026-12-08T12:47:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130283000298697092-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130283000298697092-video.mp4",
+      "durationSeconds": 30.19,
+      "note": "Three-way test on one prompt: HappyWan, Seedance 2.5 and MAGI-2, stacked in the frame. The author finds HappyWan follows the prompt most closely."
+    },
+    {
+      "id": "servasyy-ai-658548",
+      "title": "Neon Chang'an: 45-second Chinese-style cyber idol group stage MV",
+      "titleZh": "《霓虹长安》：45 秒国风赛博女团舞台 MV",
+      "category": "music",
+      "author": {
+        "name": "huangserva",
+        "handle": "servasyy_ai",
+        "url": "https://x.com/servasyy_ai"
+      },
+      "sourceUrl": "https://x.com/servasyy_ai/status/2130318505979658548",
+      "publishedAt": "2026-12-08T15:08:05Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130318505979658548-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130318505979658548-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "Two reference images from Seedream 5.5, then one storyboard prompt on HappyWan in LibTV. No editing or stitching."
+    },
+    {
+      "id": "xiaomovps-839990",
+      "title": "33-second ink-wash martial fight \"Luo Bi\" at 480p",
+      "titleZh": "33 秒国风水墨打戏《落笔》，480P 直出",
+      "category": "film",
+      "author": {
+        "name": "小墨同学",
+        "handle": "xiaomovps",
+        "url": "https://x.com/xiaomovps"
+      },
+      "sourceUrl": "https://x.com/xiaomovps/status/2130216385074839990",
+      "publishedAt": "2026-12-08T08:22:18Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130216385074839990-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130216385074839990-video.mp4",
+      "durationSeconds": 34.05,
+      "note": "Rendered at 480p in a single pass."
+    },
+    {
+      "id": "arvin010717-020343",
+      "title": "45-second one-take through a 1930s Alpine sleeper train",
+      "titleZh": "45 秒一镜到底穿过 1930 年代阿尔卑斯卧铺列车",
+      "category": "longtake",
+      "author": {
+        "name": "Arvin",
+        "handle": "Arvin010717",
+        "url": "https://x.com/Arvin010717"
+      },
+      "sourceUrl": "https://x.com/Arvin010717/status/2130270595720020343",
+      "publishedAt": "2026-12-08T11:57:43Z",
+      "prompt": "[STYLE LOCK]\nTRUE SINGLE CONTINUOUS UNBROKEN ONE-TAKE SHOT, ZERO cuts, ZERO edits, ZERO jump cuts, 16:9 widescreen, 35mm 1930s Art Deco period mystery cinema film grain, polished inlaid mahogany paneling, cut crystal stemware, and velvet evening gowns. Lighting Authority: warm pleated amber table lamps and brass corridor sconces inside the luxurious moving sleeper train contrasting briefly with cold snowy midnight blue drafts at the vestibule doorway, authentic classic matte skin textures.\n[视觉设定锚定]\n- 卧铺乘务员皮埃尔（34岁法国白人男性，油头，深蓝金线双排扣乘务礼服配白手套，右手高托两杯香槟银盘）\n- 深紫丝绒女士伊莎贝尔（33岁欧洲白人女性，波浪黑发别珍珠发夹，深紫丝绒长晚礼服，左手紧握系金链复古雕花金怀表）\n- 角落雪茄绅士康拉德（56岁白人男性，银灰分头，炭黑燕尾晚礼服，靠窗端白兰地杯）\n- 满场活人快车群像：探出包厢门聊天的皮草贵妇、提旧皮箱擦肩让过的礼帽绅士、餐车里拉手风琴穿行的乐师、穿梭倒酒白衫侍应与满座举杯谈笑的三十余位1930年代欧洲名流。\n- 场景：1930年代雪夜飞驰豪华卧铺列车，贯通柚木包厢走廊、飘雪摇晃连接间与水晶壁灯头等餐车。\n[空间与站位声明]\n摄影机一镜到底自卧铺走廊皮埃尔背后跟入，穿越飘雪连接门进热闹餐车，借交错接力深紫丝绒女士伊莎贝尔穿手风琴乐师与宾客落座靠窗尾桌。\nCLIP — 东方快车三节车厢递怀表（45秒｜真·一镜到底，全程单镜零剪辑）\n阶段一（0–9s｜中景｜28mm斯坦尼康贴身跟穿柚木走廊）：前景：虚化刚推开雕花木门的皮草贵妇横跨半步遮过画左后微笑让道。焦点：微微摇晃的柚木走廊内皮埃尔高托香槟银盘步伐稳健，敏捷避开迎面提旧皮箱走来的礼帽男宾，沿酒红长地毯疾步走向黄铜玻璃门。背景：窗外飞速倒退的阿尔卑斯雪松。末态：皮埃尔用肘推开黄铜门。\n阶段二（9–17s｜中近景→中景｜斯坦尼康跨过飘雪连接间冲入餐车）：前景：虚化黄铜镶玻璃门框贴两侧划过，细雪卷入缝隙。焦点：推开餐车大门刹那温暖华丽餐车铺展——端银冰桶的白衫侍应斜穿前景挡幅，皮埃尔绕过举杯宾客向右递香槟。背景：雪白桌布、百褶小台灯与高脚杯林立的满座头等餐车。末态：皮埃尔与迎面走来的深紫丝绒女士错身。\n阶段三（17–26s｜中景｜斯坦尼康错身瞬间甩离侍应接力伊莎贝尔）：前景：虚化黑马甲手风琴乐师拉着圆舞曲侧身擦过前景，红黑风箱形成极富韵律的动态遮挡。焦点：乐师滑出画右瞬间，深紫丝绒长裙的伊莎贝尔仪态万方步入画面中心，从容让过甜品车侍应与起身致意男宾，左手紧握雕花金怀表目光锁住尽头靠窗独坐的康拉德。背景：车窗外黑夜雪峰掠过。末态：伊莎贝尔绕过最后两张圆桌靠近尾桌。\n阶段四（26–36s｜中近景｜斯坦尼康弧移绕至尾桌侧面45度）：前景：虚化邻桌举杯大笑珍珠项链女宾侧背掠过画左。焦点：康拉德听见裙摆轻响放下酒杯抬头；伊莎贝尔拉开对面红绒椅从容落座，摊开掌心将系金链雕花金怀表平放雪白桌布，指尖轻推滑向桌中。背景：沸腾欢笑的整节璀璨餐车纵深。末态：金怀表停在康拉德杯沿一寸处，表盖清脆弹开。\n阶段五（36–45s｜近景→双人过肩收稳｜斯坦尼康缓推锁定微妙对视）：前景：虚化白桌布与弹开表盖的金怀表轮廓。焦点：伊莎贝尔抬眸直视康拉德微凝双眼，唇角勾起冷静浅笑轻声道：\"Eleven forty-two. Right on time.\" 康拉德低头扫过表盘指针又抬头望她，露出心照不宣的沉稳微笑，合盖将金怀表收入燕尾服内袋。背景：窗外暗蓝雪夜与车厢暖融宾客人群。末态：两人隔桌举杯轻碰，单镜收束。\n[BGM & 声音设计]\n0–9秒窄廊沉稳铁轨哐当与木门轻响；9–17秒推连接门暴涨雪夜狂风入餐车后被厚门切回温暖，手风琴圆舞曲、碰杯与欢笑铺满空间；26秒金怀表滑过桌布与表盖弹开咔哒声清脆入耳；36秒女士英文低语优雅清晰，最后6秒手风琴与大提琴温柔缠绕收尾。\n[NEGATIVE]\ncuts, edits, jump cuts, dissolves, modern clothes, smartphones, cartoon, anime, CGI look, blurry, extra fingers, distorted watch dial, text, subtitles, watermark, flat artificial lighting, plastic skin.",
+      "promptSourceUrl": "https://x.com/Arvin010717/status/2130270595720020343",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130270595720020343-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130270595720020343-video.mp4",
+      "durationSeconds": 45.06
+    },
+    {
+      "id": "xueyu1125-163638",
+      "title": "Ink-brush animation: a swordsman and ink-drawn tigers",
+      "titleZh": "水墨动画：挥笔剑客与墨笔老虎",
+      "category": "anime",
+      "author": {
+        "name": "雪瑜",
+        "handle": "xueyu1125",
+        "url": "https://x.com/xueyu1125"
+      },
+      "sourceUrl": "https://x.com/xueyu1125/status/2130206722191163638",
+      "publishedAt": "2026-12-08T07:43:54Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130206722191163638-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130206722191163638-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "joshesye-053042",
+      "title": "One-take along Shanghai's Nanjing Road chasing a silver four-point star",
+      "titleZh": "一镜到底穿过上海南京路，追着一枚银色四角星",
+      "category": "longtake",
+      "author": {
+        "name": "行者AI视频",
+        "handle": "joshesye",
+        "url": "https://x.com/joshesye"
+      },
+      "sourceUrl": "https://x.com/joshesye/status/2129987782408053042",
+      "publishedAt": "2026-12-07T17:13:55Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2129987782408053042-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2129987782408053042-video.mp4",
+      "durationSeconds": 35.1
+    }
+  ]
+}
