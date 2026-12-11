@@ -1,8 +1,8 @@
 # Desert warrior vs giant spider mechs: HappyWan vs Seedance 2.5
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130392882943279493-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=lolita-9dzz-279493)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130392882943279493-preview.webp)](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=lolita-9dzz-279493#comparison)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=lolita-9dzz-279493)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130392882943279493-video.mp4) · [Source post](https://x.com/lolita_9dzz/status/2130392882943279493)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=lolita-9dzz-279493#comparison)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130392882943279493-video.mp4) · [Source post](https://x.com/lolita_9dzz/status/2130392882943279493)
 
 - Author / credit: AR (@lolita_9dzz)
 - Duration: 30.08 seconds
@@ -20,4 +20,4 @@ The creator did not publish an exact prompt in the sources reviewed for this ent
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)

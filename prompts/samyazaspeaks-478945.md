@@ -1,8 +1,8 @@
 # Tracking shot through a flooded city: mech vs sea creature
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130112045320478945-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=samyazaspeaks-478945)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130112045320478945-preview.webp)](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=samyazaspeaks-478945#film)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=samyazaspeaks-478945)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130112045320478945-video.mp4) · [Source post](https://x.com/SamyazaSpeaks/status/2130112045320478945)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=samyazaspeaks-478945#film)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130112045320478945-video.mp4) · [Source post](https://x.com/SamyazaSpeaks/status/2130112045320478945)
 
 - Author / credit: Samyaza Speaks (@SamyazaSpeaks)
 - Duration: 45.06 seconds
@@ -20,4 +20,4 @@ The creator did not publish an exact prompt in the sources reviewed for this ent
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)

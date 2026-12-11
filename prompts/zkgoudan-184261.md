@@ -1,8 +1,8 @@
 # Found-footage giant cat attack on a city
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130140882838184261-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=zkgoudan-184261)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130140882838184261-preview.webp)](https://suno.bi/prompts/happywan/zkgoudan-184261?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=zkgoudan-184261)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=zkgoudan-184261)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130140882838184261-video.mp4) · [Source post](https://x.com/zkgoudan/status/2130140882838184261)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan/zkgoudan-184261?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=zkgoudan-184261)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130140882838184261-video.mp4) · [Source post](https://x.com/zkgoudan/status/2130140882838184261)
 
 - Author / credit: 李狗蛋3.0 🔶 (@zkgoudan)
 - Duration: 45.03 seconds
@@ -24,4 +24,4 @@ Prompt source: https://x.com/zkgoudan/status/2130140985284051396
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)

@@ -1,8 +1,8 @@
 # Action and VFX stress test: armored creature fight and a glowing sword
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130009043989397699-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=charaspowerai-397699)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130009043989397699-preview.webp)](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=charaspowerai-397699#film)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=charaspowerai-397699)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130009043989397699-video.mp4) · [Source post](https://x.com/CharaspowerAI/status/2130009043989397699)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=charaspowerai-397699#film)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130009043989397699-video.mp4) · [Source post](https://x.com/CharaspowerAI/status/2130009043989397699)
 
 - Author / credit: Pierrick Chevallier | IA (@CharaspowerAI)
 - Duration: 45.04 seconds
@@ -18,4 +18,4 @@ The creator did not publish an exact prompt in the sources reviewed for this ent
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)

@@ -7,7 +7,7 @@
   "description": "A curated collection of videos made with HappyWan (Alibaba's 45-second, up-to-70-reference video model) and shared on X — one-take long shots, short films, anime, music and dance, multilingual dialogue, multi-reference workflows and same-prompt model comparisons — with original files, creator credits and verbatim public prompts. To turn your own song into a music video with HappyWan, open SunoMV.",
   "descriptionZh": "收集 X 上用 HappyWan（阿里的 45 秒直出、最多 70 路参考的视频模型）做出的视频作品：一镜到底长镜头、短片、动画、音乐与舞蹈、多语言对白、多参考工作流，以及同提示词的模型对比；附原视频文件、创作者署名和公开的原文提示词。想用 HappyWan 把自己的歌做成 MV，可以直接在 SunoMV 开拍。",
   "model": "HappyWan",
-  "collectedOn": "2026-12-10",
+  "collectedOn": "2026-12-11",
   "publicationCutoffUtc": "2026-12-07T15:00:00Z",
   "maxDurationSeconds": 60,
   "topics": [
@@ -30,7 +30,8 @@
     "landingUrl": "https://suno.bi/features/happy-wan",
     "landingUrlZh": "https://suno.bi/zh/ai-music-video-generator",
     "cta": "Turn your song into a music video with HappyWan on SunoMV",
-    "ctaZh": "在 SunoMV 用 HappyWan 把你的歌做成 MV"
+    "ctaZh": "在 SunoMV 用 HappyWan 把你的歌做成 MV",
+    "pagesUrl": "https://suno.bi/prompts/happywan"
   },
   "mediaHosts": [
     "bibigpt-apps.chatvid.ai"
@@ -78,6 +79,11 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-11",
+      "en": "+20 videos (42 → 62), including a one-take Butterfly Lovers with its full prompt and eight same-prompt comparisons.",
+      "zh": "新增 20 条（42 → 62），含一条附完整提示词的一镜到底梁祝，以及 8 条同提示词对比。"
+    },
     {
       "date": "2026-12-10",
       "en": "First release, three days after HappyWan launched.",
@@ -860,6 +866,377 @@
       "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2129987782408053042-preview.webp",
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2129987782408053042-video.mp4",
       "durationSeconds": 35.1
+    },
+    {
+      "id": "aimikoda-197003",
+      "title": "A character painted into existence from the feet up",
+      "titleZh": "角色从脚开始被颜料一层层画出来",
+      "category": "anime",
+      "author": {
+        "name": "Kōda",
+        "handle": "aimikoda",
+        "url": "https://x.com/aimikoda"
+      },
+      "sourceUrl": "https://x.com/aimikoda/status/2130954403641197003",
+      "publishedAt": "2026-12-10T09:14:55Z",
+      "prompt": "Use @[ref image] as the exact and only appearance reference for the character. Preserve the face, hairstyle, body proportions, outfit, accessories, materials, colors and overall visual style exactly.\n\nCreate a fast, mesmerizing cinematic sequence in empty three-dimensional space where the character is built into existence through layered paint construction. No canvas, no floor, no studio, no environment and no pre-existing silhouette.\n\nThe construction begins at the feet and progresses upward in one continuous connected flow. Nothing appears all at once and no isolated body part may form independently in empty space. Every newly formed section must grow directly from the section below it, so the character feels physically constructed from the feet upward.\n\nPaint is the construction material itself, not a decorative effect placed on top of the finished character. Fresh paint surges, wraps and deposits itself in successive layers. A first pass creates rough volume. Additional passes refine anatomy, clothing mass and silhouette. Further passes resolve folds, seams, facial structure, hair and surface detail. Once an area is completed, the paint effect disappears there and only the final character material remains. Visible paint exists only at the active construction edge where the next section is still forming.\n\nThe character must not remain static during construction. As each new body region forms, it should already begin moving naturally. The feet plant and adjust, the legs shift weight, the hips rotate, the torso twists, the shoulders open, the arms flow, the hands articulate, the neck turns and the head rises into motion as it forms. The growing body should feel alive before completion, as if motion is being born together with the form itself. Hair and clothing should react dynamically to this movement and to the momentum of the paint flow.\n\nStart at the feet with dense paint accumulation forming the shoes and soles, then build upward through the ankles and lower legs. The lower legs extend into the knees and thighs, the thighs into the hips and torso, the torso into the shoulders and arms, the arms into the hands and fingers, then upward through the neck, head, face and hair. Clothing and accessories must emerge from their correct connected locations as part of the same upward progression.\n\nUse different paint behavior for different materials. Thick impasto strokes build major clothing masses and silhouette shapes. Broad painterly passes define anatomy and volume. Narrower brush trails carve seams, folds and accessory contours. Softer blended pigment resolves skin and organic surfaces. Dense glossy paint compresses into metallic or hard costume elements. Hair grows from the completed scalp through elongated flowing strokes that refine into the exact hairstyle from Image 1. All paint colors must come directly from the palette of reference image.\n\nKeep the camera extremely dynamic and cinematic while still following the upward build. Stay close to the active construction front and travel upward with it. Use aggressive vertical rises, fast push-ins, sweeping arcs, tight spirals, whip-like direction changes and macro fly-bys. Skim past wet paint as it becomes solid surface, orbit partially formed anatomy, then continue rising as the next connected section forms above. Frequently shift scale, from extreme close-ups of brush texture becoming fabric weave, skin detail or accessory edges to wider reveals of the partially completed body moving in space.\n\nThe motion should build in intensity together with the construction. Early movement can be subtle and structural, then become increasingly expressive as more of the body is completed. By the time the torso and arms are formed, the character should already be performing a fluid, dynamic, visually striking motion rather than waiting in a neutral pose. The final fully formed character should land in a powerful moving reveal, not a static mannequin-like stance.\n\nThe face is the final major completion event. The neck and head structure form first, then successive paint layers resolve the facial volume, eyes, nose, lips, skin detail and exact identity from reference image. Hair follows last, growing upward and outward from the completed scalp through flowing paint strokes that settle into the finished hairstyle while still responding to the character’s movement.\n\nKeep the entire sequence extremely fast, vertical, detailed and hypnotic. No slow motion, no disconnected floating parts, no teleporting anatomy, no duplicated limbs, no broken anatomy, no redesign, no extra props and no paint effect lingering on already finished surfaces.\n\nFinish at peak momentum as the final facial details, hair strands and costume micro-details lock into place. The last active paint strokes race upward across the remaining unfinished areas, resolve them into their final material state and vanish, leaving only the fully completed character from reference image. in a dynamic final motion beat as the camera performs a final energetic reveal.",
+      "promptSourceUrl": "https://x.com/aimikoda/status/2130954403641197003",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130954403641197003-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130954403641197003-video.mp4",
+      "durationSeconds": 20.04
+    },
+    {
+      "id": "agonyframe-344318",
+      "title": "Anime bar scene with a lucky cat, HappyWan vs Seedance 2.5 draft",
+      "titleZh": "招财猫酒吧动画，HappyWan 对比 Seedance 2.5 draft",
+      "category": "comparison",
+      "author": {
+        "name": "Agony",
+        "handle": "Agonyframe",
+        "url": "https://x.com/Agonyframe"
+      },
+      "sourceUrl": "https://x.com/Agonyframe/status/2131056302734344318",
+      "publishedAt": "2026-12-10T15:59:50Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131056302734344318-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131056302734344318-video.mp4",
+      "durationSeconds": 16.04,
+      "note": "Same prompt; top is HappyWan, bottom is a Seedance 2.5 draft."
+    },
+    {
+      "id": "omidaziz-778569",
+      "title": "Counting to ten on fingers: HappyWan vs Seedance 2.5 vs Kling 4",
+      "titleZh": "用手指和声音数到十：HappyWan、Seedance 2.5、Kling 4 对比",
+      "category": "comparison",
+      "author": {
+        "name": "omid",
+        "handle": "omidaziz",
+        "url": "https://x.com/omidaziz"
+      },
+      "sourceUrl": "https://x.com/omidaziz/status/2131120922119778569",
+      "publishedAt": "2026-12-10T20:16:36Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131120922119778569-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131120922119778569-video.mp4",
+      "durationSeconds": 45.12,
+      "note": "Same prompt across HappyWan, Seedance 2.5 and Kling 4; the author reports only HappyWan counts all ten correctly."
+    },
+    {
+      "id": "noel-ai-lab-527194",
+      "title": "Motion-graphics reveal of an anime girl in a lime hoodie",
+      "titleZh": "青柠卫衣动漫少女的动态图形开场",
+      "category": "anime",
+      "author": {
+        "name": "のえる｜AI動画クリエイター",
+        "handle": "noel_ai_lab",
+        "url": "https://x.com/noel_ai_lab"
+      },
+      "sourceUrl": "https://x.com/noel_ai_lab/status/2131020331238527194",
+      "publishedAt": "2026-12-10T13:36:54Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131020331238527194-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131020331238527194-video.mp4",
+      "durationSeconds": 30.04
+    },
+    {
+      "id": "maxxmalist-209005",
+      "title": "A woman dancing at home, HappyWan vs Seedance 2.5 with cost",
+      "titleZh": "居家跳舞的女生，HappyWan 对比 Seedance 2.5 并附成本",
+      "category": "comparison",
+      "author": {
+        "name": "MAX",
+        "handle": "maxxmalist",
+        "url": "https://x.com/maxxmalist"
+      },
+      "sourceUrl": "https://x.com/maxxmalist/status/2131124599979209005",
+      "publishedAt": "2026-12-10T20:31:13Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131124599979209005-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131124599979209005-video.mp4",
+      "durationSeconds": 15.04,
+      "note": "Same prompt; the author reports Seedance 2.5 at $3.54 and HappyWan at $0.75 for this clip."
+    },
+    {
+      "id": "ironsage-907727",
+      "title": "Four-girl street dance, HappyWan vs Seedance 2.5",
+      "titleZh": "四人街头舞蹈，HappyWan 对比 Seedance 2.5",
+      "category": "comparison",
+      "author": {
+        "name": "Akshay Dawra",
+        "handle": "IronSage_",
+        "url": "https://x.com/IronSage_"
+      },
+      "sourceUrl": "https://x.com/IronSage_/status/2130893576657907727",
+      "publishedAt": "2026-12-10T05:13:13Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130893576657907727-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130893576657907727-video.mp4",
+      "durationSeconds": 30.08,
+      "note": "Same prompt; top is HappyWan, bottom is Seedance 2.5."
+    },
+    {
+      "id": "influencer-2255-558644",
+      "title": "Writing and mailing a letter at golden hour, HappyWan vs Seedance 2.5",
+      "titleZh": "黄昏写信寄信，HappyWan 对比 Seedance 2.5",
+      "category": "comparison",
+      "author": {
+        "name": "Zahra AI",
+        "handle": "Influencer_2255",
+        "url": "https://x.com/Influencer_2255"
+      },
+      "sourceUrl": "https://x.com/Influencer_2255/status/2130842364826558644",
+      "publishedAt": "2026-12-10T01:49:43Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130842364826558644-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130842364826558644-video.mp4",
+      "durationSeconds": 30.11,
+      "note": "Same prompt; top is HappyWan, bottom is Seedance 2.5."
+    },
+    {
+      "id": "wtry1102-395151",
+      "title": "Koharu and Suzu, a two-girl dialogue on a snowy street",
+      "titleZh": "小春和铃：雪中街头两人对话动画",
+      "category": "anime",
+      "author": {
+        "name": "WTR",
+        "handle": "wtry1102",
+        "url": "https://x.com/wtry1102"
+      },
+      "sourceUrl": "https://x.com/wtry1102/status/2130866509480395151",
+      "publishedAt": "2026-12-10T03:25:40Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130866509480395151-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130866509480395151-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "ehuanglu-010502",
+      "title": "A chain of small rescues on a city street, ending in a church",
+      "titleZh": "城市街头一连串小小的相救，最后落在教堂里",
+      "category": "film",
+      "author": {
+        "name": "el.cine",
+        "handle": "EHuanglu",
+        "url": "https://x.com/EHuanglu"
+      },
+      "sourceUrl": "https://x.com/EHuanglu/status/2130855772519010502",
+      "publishedAt": "2026-12-10T02:43:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130855772519010502-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130855772519010502-video.mp4",
+      "durationSeconds": 44.41
+    },
+    {
+      "id": "d-studioproject-635422",
+      "title": "Black-and-white realism: an old man, a woman in leather and an office chair",
+      "titleZh": "黑白写实短片：老人、皮衣女子和一把办公椅",
+      "category": "film",
+      "author": {
+        "name": "DStudioproject",
+        "handle": "D_studioproject",
+        "url": "https://x.com/D_studioproject"
+      },
+      "sourceUrl": "https://x.com/D_studioproject/status/2131089088241635422",
+      "publishedAt": "2026-12-10T18:10:07Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131089088241635422-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131089088241635422-video.mp4",
+      "durationSeconds": 50.5,
+      "note": "Stills made with Nano Banana 3, video made with HappyWan on Higgsfield."
+    },
+    {
+      "id": "yaya90n5-295769",
+      "title": "Two schoolgirls walking to school with toast",
+      "titleZh": "叼着吐司一起上学的两个女生",
+      "category": "anime",
+      "author": {
+        "name": "yaya",
+        "handle": "yaya90n5",
+        "url": "https://x.com/yaya90n5"
+      },
+      "sourceUrl": "https://x.com/yaya90n5/status/2131161949652295769",
+      "publishedAt": "2026-12-10T22:59:38Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131161949652295769-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131161949652295769-video.mp4",
+      "durationSeconds": 20.04
+    },
+    {
+      "id": "girlxid-651103",
+      "title": "Fire spear vs ice dragon 3D anime combat, HappyWan vs Seedance 2.5",
+      "titleZh": "火枪对冰龙的 3D 动画战斗，HappyWan 对比 Seedance 2.5",
+      "category": "comparison",
+      "author": {
+        "name": "Ana de Armas",
+        "handle": "girlxid",
+        "url": "https://x.com/girlxid"
+      },
+      "sourceUrl": "https://x.com/girlxid/status/2130952542301651103",
+      "publishedAt": "2026-12-10T09:07:31Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130952542301651103-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130952542301651103-video.mp4",
+      "durationSeconds": 30.02,
+      "note": "Same prompt; HappyWan and Seedance 2.5 side by side."
+    },
+    {
+      "id": "ludoviccreator-799034",
+      "title": "A dark lord and his raven under an eclipse, 11 shots from 3 references",
+      "titleZh": "日蚀下的暗黑领主与乌鸦，3 张参考图 11 个镜头",
+      "category": "film",
+      "author": {
+        "name": "LudovicCreator",
+        "handle": "LudovicCreator",
+        "url": "https://x.com/LudovicCreator"
+      },
+      "sourceUrl": "https://x.com/LudovicCreator/status/2130958248085799034",
+      "publishedAt": "2026-12-10T09:30:12Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130958248085799034-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130958248085799034-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "One prompt, 11 shots, 3 reference images."
+    },
+    {
+      "id": "zhengjunting92-617090",
+      "title": "The Butterfly Lovers in one 42-second take",
+      "titleZh": "一镜到底的梁山伯与祝英台",
+      "category": "longtake",
+      "author": {
+        "name": "鄭鈞霆",
+        "handle": "ZHENGJUNTING92",
+        "url": "https://x.com/ZHENGJUNTING92"
+      },
+      "sourceUrl": "https://x.com/ZHENGJUNTING92/status/2131032809653617090",
+      "publishedAt": "2026-12-10T14:26:29Z",
+      "prompt": "【全局画面与绝对静音配乐铁律】\n画面仅呈现穿着完整得体古装衣物的真实人物与六个交替时空的写实景致；严禁叠加任何字幕、双语翻译、片名、标题、时间标签、说明文案、弹幕、贴纸或水印；书院牌匾、宣纸字迹、石碑刻字均做自然模糊虚化处理，绝不生成可读乱码文字。\n**【全片最高优先级音频铁律】全片 0.0–45.0s 绝对禁止生成任何背景音乐、BGM、二胡、古筝、琵琶、笛萧、小提琴、钢琴弦乐、鼓点、旋律铺底、旁白、画外音、人声对白、哭嚎抽泣声或喘息配音；全片 6 个主镜头均只允许输出极度干燥、冷峻、克制的真实物理环境声与布料雨滴拟音（Foley Only）。**\n\n【基础规格】\n总时长 45 秒，16:9 横屏，60fps，真人写实东方水墨悲剧电影质感（参考九十年代经典东方悲情古装电影 35mm 湿润冷峻暗调胶片美学：重阴影、重潮湿质感、重粗麻与暗红织锦实拍肌理，彻底去玄幻、零仙侠发光特效，适配 SD2.5 一次性生成）；人物肤色与衣物完全沉入当下暗调或微弱灯火的自然曝光中，杜绝棚拍补光、美颜磨皮与“贴纸分离感”；保留真实皮肤纹理、水滴反光与自然运动模糊。\n\n【人物身份与干净肤色锁定】\n- 【女主（英台）】仅参考 @image_2 的脸型、五官、骨相、身高比例与东方古典气质（下文一律以“女主”指代，全程不换脸、不戴眼镜）；面容光照与色温完全服从各场景实景光线。**绝对洁净均匀肤色**：全程保持自然清冷白皙的原生肤色、极克制的自然清淡唇色与真实肌肤纹理——**彻底无腮红、无微粉、脸颊绝不发红**（即使身着暗红嫁衣也坚决不画红脸蛋）。\n- 【男主（山伯）】仅参考 @image_1 的脸型、五官、骨相、身高比例与清隽书生气（下文一律以“男主”指代，全程不换脸）；面容光照与色温服从实景自然光，长发束起高髻（雨中与深夜微有湿发散落额际）。\n\n【全片“相爱↔悲剧”交替卡点防错位铁律】\n- **严格锁定“男左女右”坐标轴线**：全片所有双人同框及特写衔接严格保持**男主在画左、女主在画右**的方位，绝不左右镜像跳轴。\n- **五处高精度特写卡点硬切（Close-Up Match Cut）**：严格遵循**「相识（暖青）↔ 悲①（冷雨）↔ 相爱（暖灯）↔ 悲②（浓黑红嫁）↔ 深爱识破（暗暖烛火）↔ 悲③（黑雨抱碑与苍白晨雾）」**的强情绪反差交替；每一次切镜均在极近特写或前景布料擦除的精准毫秒完成零错位硬切，冷暖光影剧烈对冲。\n\n【四套高反差写实古装服饰表（粗麻真丝实拍肌理、完整得体不走光、绝不串衣）】\n1. **书院同窗男装（镜头 1、3 专属｜青灰素朴）**：\n   - 女主（女扮男装）：**素白泛青的粗麻宽袖古风书生直裾长袍（交领整齐严实）、素色布带束腰**，黑发高束简洁木簪少年髻；\n   - 男主：**洗旧淡竹青色粗麻古风书生交领长袍、深青布带束腰**，简洁木簪束发。\n2. **暴雨生离女装（镜头 2 专属｜凄冷湿重）**：\n   - 女主：**湿透贴身的素雅月白拼浅青灰古风交领长袖襦裙与长水袖**，黑发半挽微湿散落；\n   - 男主：**彻底被暴雨淋成深墨青色的湿重粗麻书生宽袍**，额前湿发垂落。\n3. **雨夜识破中衣（镜头 5 专属｜克制写实微擦边）**：\n   - 女主：**湿透的青灰外袍自肩头滑落后，内穿一件微湿柔软的素白色细麻交领中衣（完整包裹躯干绝不走光，仅在交领微敞处克制展露精致冷白锁骨与颈侧线条）**，一头乌黑长发彻底散落披肩微湿；\n   - 男主：**略带雨湿的竹青粗麻书生袍（领口微松）**。\n4. **暗红沉郁嫁衣（镜头 4、6 专属｜婚丧同调压迫感）**：\n   - 女主：**厚重暗沉的深绛暗红织锦刺绣古风嫁衣（宽大沉重的暗红长袖、层叠交领穿戴严实）配冷暗金属发饰与垂覆暗红薄纱盖头**，镜头 6 中黑发淋湿凌乱贴于苍白洁净的脸颊与颈侧。\n\n【6 拍“相爱↔悲剧”交替卡点时间轴（含逐镜独立无配乐声轨控制）】\n\n- **镜头 1｜0.0–6.0s｜【相识・青雅微雨】书院木廊初遇 → 案前执笔碰指（卡点①：6.0s）**\n  - 画面与精准节拍：0.0–3.6s 清冷温润的江南旧书院青石木廊，窗外细雨微蒙、绿竹摇曳，自然青灰漫射光透入素朴书斋。画左穿**洗旧淡竹青书生袍**的男主与画右女扮男装、穿**素白泛青粗麻书生袍高束木簪**的女主相对立于旧木书案前，目光清澈坦荡，女主眼角微弯无声浅笑，空气轻盈干净。\n  - 3.6–6.0s 切至旧木书案上方**极近手部俯平特写**——画左男主的右手与画右女主的左手同时伸向案头砚台旁的一支毛笔，两只沾着些许清淡墨痕的手在画面正中央**指尖意外轻轻相碰、双双顿住半秒**；6.0s 就在两手指尖轻触定格的精准一拍，骤然冰冷硬切！\n  - 【本镜声轨硬控】：绝对零BGM、零古筝笛声、零人声对白或笑声；仅保留窗外细碎清脆的檐下雨滴声、旧木地板轻踏声与毛笔轻触瓷砚的极细微干声。\n\n- **镜头 2｜6.0–11.5s｜【悲①・铁青暴雨】高墙石阶生离 → 湿袖滑脱抓空滴水（卡点②：11.5s）**\n  - 画面与精准节拍：6.0s **手部特写 100% 同坐标残酷硬切**！温暖轻触的指尖零延迟变成**铁青暴雨中两只浸透雨水的手死死攥紧、却被蛮力生生扯开**！画右换回湿透**月白浅灰古风长袖女装**的女主手腕被画外力量猛地向右拽离，湿沉的长袖一寸寸从画左男主紧握的指缝中冰冷滑脱！\n  - 7.5–10.3s 镜头疾速后拉至压抑低饱和的铁青色暴雨高墙石阶中近景：倾盆大雨砸得泥水四溅，隔着重重雨帘，画左全身湿透的男主在雨中失魂伸手向前虚抓、红着眼无声颤抖，画右女主被迫踉跄倒退回望、泪珠混着冰冷雨水滚落洁净白皙的脸颊（绝不发红、不出声）。\n  - 10.3–11.5s 干脆切至**画左男主失力垂落的左手极致特写**——雨水顺着僵硬苍白的指尖不断往下滴落；11.5s 就在一滴沉重雨水脱离指尖的精准一拍，瞬间暖切回闪！\n  - 【本镜声轨硬控】：绝对零BGM、零二胡弦乐、零哭声呼喊或配音；仅保留骤然炸开的倾盆冷雨轰鸣声、泥泞石阶雨滴砸落声与湿透衣袖撕扯滑脱的沉闷布料摩擦声。\n\n- **镜头 3｜11.5–18.5s｜【相爱・昏黄油灯】深夜书斋执手习字 → 含笑垂眸灯影晃屏（卡点③：18.5s）**\n  - 画面与精准节拍：11.5s **左手特写 100% 同坐标暖切回归**！刚才雨中滴水抓空的僵硬左手，零延迟化作**温暖昏黄油灯下稳稳包住女主手背的温热大手**！镜头平稳拉出极富电影暗调质感的深夜旧书斋中近景：唯一光源为案头一盏豆大摇曳的昏黄油灯，周围沉入浓郁墨黑暗部。\n  - 12.5–16.8s 画左穿**竹青书生袍**的男主俯身贴近画右男装的女主身侧，手把手极温柔地握着她执笔的手在素纸上缓慢落墨；两人肩臂相挨、呼吸极近，女主悄悄偏过头抬眼望他，恰好撞进他低垂温柔的视线里，两人眼底盛满隐秘而炽热的欢喜、克制地无声浅笑。\n  - 16.8–18.5s 顺滑推至**画右女主被暖黄油灯照亮的眼眸极致特写**——她眼波流转、含笑缓缓垂下睫毛；18.2–18.5s 窗外一阵冷风潜入，昏黄油灯火苗剧烈一歪，一道浓暗摇曳的灯影瞬间横扫掠过她的眼眸！18.5s 精准卡点硬切！\n  - 【本镜声轨硬控】：绝对零BGM、零钢琴琵琶、零人声呼吸或配音；仅保留极度静谧的深夜室内底噪、毛笔饱蘸墨汁扫过宣纸的细腻沙沙声，以及 18.2s 窗隙冷风吹得灯焰轻微扑动的一声轻响。\n\n- **镜头 4｜18.5–25.0s｜【悲②・浓黑暗红】漆黑压抑暗红嫁衣 → 绝望落泪扯落红盖头（卡点④：25.0s）**\n  - 画面与精准节拍：18.5s **眼眸极致特写 100% 瞳孔坐标零位移硬切**！刚才在暖灯下含笑垂眸的双眼，在灯影扫过的同一帧骤然失去全部暖意——浓重压抑的黑影笼罩四周，同一双清澈眼眸里瞬间蓄满死寂绝望，一颗饱满清泪无声滑过她极其洁净苍白的脸颊（绝不画腮红）。\n  - 19.8–23.8s 镜头沉沉向后拉开：置身于昏暗逼仄、冷峻压抑如丧礼般毫无喜气的黑夜花轿/深暗长廊中，女主已身着厚重暗沉的**深绛暗红织锦嫁衣**、头戴冷暗金属头饰，暗红薄纱盖头半掩苍白面容，暗调侧光把华丽红衣压出令人窒息的悲剧质感。\n  - 23.8–25.0s 女主眼底陡然迸出孤注一掷的凄厉决绝，抬起苍白纤手**一把狠狠抓起遮眼的暗红薄纱盖头自右向左猛力扯落**！24.7–25.0s 整片暗红薄纱随挥手疾速**自右向左完整擦掠过镜头前景形成遮屏（Whip Wipe）**，25.0s 瞬间卡点硬切回溯！\n  - 【本镜声轨硬控】：绝对零BGM、零唢呐二胡、零哭泣人声或配音；仅保留沉重压抑的夜风呼啸、深暗木轿微微吱呀闷响，以及 24.5s 暗红丝纱被猛力扯飞划破空气的干脆“唰”一声织物风声。\n\n- **镜头 5｜25.0–33.5s｜【深爱识破・暗暖烛火微擦边】暴雨木屋褪外袍露真容 → 颤抖抚颊闭眼贴胸（卡点⑤：33.5s 绝杀硬切）**\n  - 画面与精准节拍：25.0s 沿用**完全一致的自右向左布料滑落动态轨迹**零错位硬切！掠过镜头的布料无缝化作**浸透雨水的青灰粗麻书生外袍自画右女主肩头缓缓滑落**！摇曳昏暖烛火映照着窗外大雨砸窗的孤寂旧木屋：女主头顶木簪已卸，一头乌黑微湿长发如瀑散落，身上仅着一件微湿柔软贴身的**素白色细麻交领中衣**（完整遮蔽躯干绝不走光，微敞交领下自然展露精致冷白的锁骨与纤细肩颈，带着末路绝境中令人屏息的东方含蓄张力）。\n  - 27.0–31.0s 画左满身雨湿的男主瞬间看清她女儿真容，整个人震惊僵住半秒，眼底剧烈震动随即彻底融化为无法遏制的深情与痛惜——他大步跨近，微颤的右手极其轻柔珍重地贴抚上她冰凉洁净的右侧脸颊，顺势双臂将单薄微颤的她紧紧拥入怀中，两人额头相抵、在昏暖烛光与冷雨孤屋中彼此汲取最后一点滚烫温度（全程无声闭唇，绝不发红脸颊）。\n  - 31.0–33.5s 镜头极缓推至**画右女主侧脸极致特写**——她彻底放下防备，平静而无比眷恋地缓缓闭上双眼，将白皙洁净的右脸颊极其温柔地贴靠在画左男主温暖的掌心与胸膛衣襟上；33.5s 就在她闭眼贴脸、神情最温柔沉静的精准一拍，发出全片最残酷的零位移硬切！\n  - 【本镜声轨硬控】：绝对零BGM、零弦乐钢琴、零喘息哭声或配音；仅保留木屋外细密持续的夜雨敲窗声、屋内微弱烛火偶尔轻跳的极细微声响，以及外袍滑落肩头与湿润细麻中衣贴近相拥的柔软布料摩挲声。\n\n- **镜头 6｜33.5–45.0s｜【悲③终章・黑雨抱碑 → 苍白晨雾双蝶】脸颊贴冷碑悲恸 → 暗红湿袖滑落、雨歇两只素蝶入雾**\n  - 33.5–39.5s（绝杀冷酷落差）：**100% 严丝合缝锁死侧脸闭眼坐标的毁灭级硬切**！画右女主闭眼贴脸的姿势与角度纹丝不动，可温暖烛光瞬间熄灭成漆黑冰冷的倾盆暴雨——**她脸颊紧紧贴靠着的，已不再是男主温暖的掌心与胸膛，而是一块冰冷湿黑、长满雨水与暗绿青苔的孤寂青灰石碑！** 镜头极其沉重克制地缓缓向后拉出中景：漆黑荒野狂风暴雨中，身着彻底浸透沉重的**深绛暗红织锦嫁衣**、黑发湿乱紧贴苍白面庞的女主孤零零跪在泥泞雨地里，双臂死死环抱着冰冷石碑，泪水混着雨水无声滑落（面色洁净苍白、克制悲恸绝不狰狞张嘴）。38.5–39.5s 她失力贴在石碑上的苍白手背微微一滑，宽大浸透雨水的**深暗红嫁衣袖口沉沉顺着湿黑石面垂落覆过画面下沿**！\n  - 39.5–45.0s（极简东方水墨雨歇留白・彻底去玄幻）：39.5s 随湿袖垂落无缝过渡至暴雨刚刚停歇的苍白冷雾山野。天地沉入极简冷灰白东方水墨色调，低垂薄雾漫过湿润荒草与孤立的湿冷石碑，泥泞碑底仅静静留着一角湿沉的暗红衣摆；**无任何发光粒子、无任何金色特效**——镜头极缓微仰拉远中，**仅仅两只真实自然、翼尖沾着细微晶莹水珠的素雅蝴蝶**从湿润暗红衣袖边悄然振翅起飞，一前一后紧紧相依盘旋，缓缓飞入灰白朦胧的水墨远山雾气深处，自然呼吸延续至 45.0s 收尾（绝不定格、绝不黑场淡出）。\n  - 【本镜声轨硬控】：绝对零BGM、零二胡古筝小提琴、零哭声喊声或配音；33.5–39.5s 仅保留冷酷密集的暴雨砸击石碑与泥地声、荒野寒风呼啸声；39.5–45.0s 暴雨骤歇，只余山野极其寂静清冷的微风声、偶尔一两滴残雨从冷湿石碑“滴答”坠入草丛的清晰干声自然收尾。\n\n【物理连续性】\n- “相爱↔悲剧”冷暖交替闭环：镜头 1（青雅初见）→ 镜头 2（铁青暴雨生离）→ 镜头 3（昏黄油灯相爱）→ 镜头 4（浓黑暗红嫁衣落泪）→ 镜头 5（暗暖烛火褪袍相拥）→ 镜头 6（黑雨抱碑与雨歇苍白水墨双蝶）。三次温暖递进与三次悲剧重击严密交替，最终彻底沉入冷峻悲情留白。\n- 5 组极近特写防错位卡点闭环：案前指尖轻触 → 暴雨湿手被生生扯离；雨中滴水抓空左手 → 昏黄油灯握住她手背执笔的左手；灯下含笑垂眸眼眸 → 浓黑暗红嫁衣绝望滴泪眼眸；猛力扯落暗红薄纱自右向左掠屏 → 青灰外袍同方向自肩头滑落；闭眼温柔贴靠男主温暖胸膛的侧脸特写 → 同坐标闭眼死死贴靠冰冷湿黑石碑的侧脸特写。\n- 肤色、写实度与纯干声闭环：全片彻底去玄幻零发光特效；全片人物面部洁净均匀零腮红零发红；全片六镜逐镜严格输出纯实景物理环境音，零民乐零配乐零人声。\n\n【负面约束】\n**严禁在 0.0–45.0s 任何一秒出现任何背景音乐、BGM、二胡、古筝、琵琶、笛声、小提琴、钢琴弦乐、旋律铺底、配音、旁白、画外音、人声对白、哭嚎抽泣声或喘息配音（严格执行每镜独立纯物理拟音硬控）**；**严禁结尾或任何镜头出现廉价仙侠特效、金色光芒万丈、发光蝴蝶、魔法粒子、炫光光晕或漫天彩蝶奇观（结尾必须仅呈现两只真实素雅、羽翼微沾水珠的写实蝴蝶飞入灰白水墨冷雾）**；**严禁女主或男主出现大红脸蛋、戏曲红腮红、微醺红或面部异常发红（即使穿暗红嫁衣全程肤色亦必须保持洁净清冷白皙）**；**严禁任何角色出现裸体、过度暴露或走光（镜头 5 素白细麻中衣必须完整包裹躯干，仅克制展露精致锁骨肩颈）**；**严禁五处特写卡点转场出现人物左右错位、轴线跳切或黏糊慢溶解（严格执行男左女右方位与同坐标干脆硬切）**；严禁四套古装服饰彼此串场；严禁人物呈现影楼棚拍补光、美颜磨皮或“抠图贴纸感”；严禁画面出现任何可读文字、乱码碑文、乱码字迹、字幕、时间标签或水印；严禁结尾画面僵硬定格或黑场淡出。",
+      "promptSourceUrl": "https://x.com/ZHENGJUNTING92/status/2131032809653617090",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131032809653617090-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131032809653617090-video.mp4",
+      "durationSeconds": 42.28,
+      "note": "45 s / 1080P per the author; the prompt references two face images (@image_1, @image_2)."
+    },
+    {
+      "id": "loukidefi-912324",
+      "title": "A monk in a blizzard and a dragon lighter, same-prompt comparison",
+      "titleZh": "雪中僧人与龙形打火机，同提示词对比",
+      "category": "comparison",
+      "author": {
+        "name": "louki🔁",
+        "handle": "loukidefi",
+        "url": "https://x.com/loukidefi"
+      },
+      "sourceUrl": "https://x.com/loukidefi/status/2131050892312912324",
+      "publishedAt": "2026-12-10T15:38:20Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131050892312912324-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131050892312912324-video.mp4",
+      "durationSeconds": 30.04,
+      "note": "Same prompt on the same platform; the author compares HappyWan with another model."
+    },
+    {
+      "id": "aivickai-153497",
+      "title": "Guitarist under a starry sky with flower petals",
+      "titleZh": "星空花瓣里弹吉他的女孩",
+      "category": "music",
+      "author": {
+        "name": "Vickia",
+        "handle": "AiVickai",
+        "url": "https://x.com/AiVickai"
+      },
+      "sourceUrl": "https://x.com/AiVickai/status/2131138151620153497",
+      "publishedAt": "2026-12-10T21:25:04Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131138151620153497-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131138151620153497-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "malzahran2-835202",
+      "title": "Christmas short: a toy monkey and a mall Christmas tree",
+      "titleZh": "圣诞短片：玩具猴子与商场圣诞树",
+      "category": "film",
+      "author": {
+        "name": "Malzahran",
+        "handle": "Malzahran2",
+        "url": "https://x.com/Malzahran2"
+      },
+      "sourceUrl": "https://x.com/Malzahran2/status/2131142085029835202",
+      "publishedAt": "2026-12-10T21:40:42Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131142085029835202-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131142085029835202-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "forcemis-812883",
+      "title": "Skate to live: skateboarding through the city",
+      "titleZh": "为滑板而活：穿过城市的滑板短片",
+      "category": "film",
+      "author": {
+        "name": "forcemis",
+        "handle": "forcemis",
+        "url": "https://x.com/forcemis"
+      },
+      "sourceUrl": "https://x.com/forcemis/status/2131099384779812883",
+      "publishedAt": "2026-12-10T18:51:01Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131099384779812883-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131099384779812883-video.mp4",
+      "durationSeconds": 41.1
+    },
+    {
+      "id": "charaspowerai-882076",
+      "title": "First-person run across a battlefield with tanks and explosions",
+      "titleZh": "第一人称冲过坦克与爆炸的战场",
+      "category": "film",
+      "author": {
+        "name": "Pierrick Chevallier | IA",
+        "handle": "CharaspowerAI",
+        "url": "https://x.com/CharaspowerAI"
+      },
+      "sourceUrl": "https://x.com/CharaspowerAI/status/2131056410288882076",
+      "publishedAt": "2026-12-10T16:00:15Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131056410288882076-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131056410288882076-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "chengzilhy-398966",
+      "title": "Escaping zombies down a rainy alley, from a HappyWan vs Seedance 2.5 test",
+      "titleZh": "雨巷逃离丧尸，出自 HappyWan 与 Seedance 2.5 实测",
+      "category": "comparison",
+      "author": {
+        "name": "小宇Chengzi",
+        "handle": "Chengzilhy",
+        "url": "https://x.com/Chengzilhy"
+      },
+      "sourceUrl": "https://x.com/Chengzilhy/status/2130866135130398966",
+      "publishedAt": "2026-12-10T03:24:10Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130866135130398966-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130866135130398966-video.mp4",
+      "durationSeconds": 31.08,
+      "note": "Clip from the author's HappyWan vs Seedance 2.5 test thread."
     }
   ]
 }

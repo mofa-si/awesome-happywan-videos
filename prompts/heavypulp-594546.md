@@ -1,8 +1,8 @@
 # Physics test: shotgun blast through a watermelon at dusk
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130452199402594546-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=heavypulp-594546)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130452199402594546-preview.webp)](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=heavypulp-594546#film)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=heavypulp-594546)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130452199402594546-video.mp4) · [Source post](https://x.com/heavypulp/status/2130452199402594546)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=heavypulp-594546#film)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130452199402594546-video.mp4) · [Source post](https://x.com/heavypulp/status/2130452199402594546)
 
 - Author / credit: Heavy Pulp (@heavypulp)
 - Duration: 45.06 seconds
@@ -20,4 +20,4 @@ The creator did not publish an exact prompt in the sources reviewed for this ent
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)

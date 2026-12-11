@@ -1,8 +1,8 @@
 # Barroom standoff acting test with a stack of cash
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130679981760024717-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=panterra0x-024717)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130679981760024717-preview.webp)](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=panterra0x-024717#voice)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=panterra0x-024717)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130679981760024717-video.mp4) · [Source post](https://x.com/Panterra0x/status/2130679981760024717)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=panterra0x-024717#voice)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130679981760024717-video.mp4) · [Source post](https://x.com/Panterra0x/status/2130679981760024717)
 
 - Author / credit: Evan Schindler (@Panterra0x)
 - Duration: 30.04 seconds
@@ -20,4 +20,4 @@ The creator did not publish an exact prompt in the sources reviewed for this ent
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)

@@ -1,8 +1,8 @@
 # Multi-reference grid workflow: Mediterranean villa scenes
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130161242795065835-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=maxescu-065835)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130161242795065835-preview.webp)](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=maxescu-065835#workflow)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=maxescu-065835)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130161242795065835-video.mp4) · [Source post](https://x.com/maxescu/status/2130161242795065835)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=maxescu-065835#workflow)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130161242795065835-video.mp4) · [Source post](https://x.com/maxescu/status/2130161242795065835)
 
 - Author / credit: Alex Patrascu (@maxescu)
 - Duration: 45.04 seconds
@@ -20,4 +20,4 @@ The creator did not publish an exact prompt in the sources reviewed for this ent
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)

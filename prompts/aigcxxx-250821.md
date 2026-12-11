@@ -1,8 +1,8 @@
 # Same prompt and references: HappyWan 45s vs Seedance 2.5 30s
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130413995270250821-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=aigcxxx-250821)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130413995270250821-preview.webp)](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=aigcxxx-250821#comparison)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=aigcxxx-250821)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130413995270250821-video.mp4) · [Source post](https://x.com/AIGCxxx/status/2130413995270250821)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=aigcxxx-250821#comparison)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130413995270250821-video.mp4) · [Source post](https://x.com/AIGCxxx/status/2130413995270250821)
 
 - Author / credit: 就爱迟到 (@AIGCxxx)
 - Duration: 45.07 seconds
@@ -20,4 +20,4 @@ The creator did not publish an exact prompt in the sources reviewed for this ent
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)

@@ -1,8 +1,8 @@
 # Typhoon at sea: destroyers, a giant knight and a colossal squid (45s, 17 shots)
 
-[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130327531727560817-preview.webp)](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=d-studioproject-560817)
+[![Preview](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130327531727560817-preview.webp)](https://suno.bi/prompts/happywan/d-studioproject-560817?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=d-studioproject-560817)
 
-**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=d-studioproject-560817)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130327531727560817-video.mp4) · [Source post](https://x.com/D_studioproject/status/2130327531727560817)
+**[▶ Turn your song into a music video with HappyWan on SunoMV](https://suno.bi/prompts/happywan/d-studioproject-560817?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos&utm_content=d-studioproject-560817)** · [Original file](https://bibigpt-apps.chatvid.ai/awesome/happywan/2130327531727560817-video.mp4) · [Source post](https://x.com/D_studioproject/status/2130327531727560817)
 
 - Author / credit: DStudioproject (@D_studioproject)
 - Duration: 44.03 seconds
@@ -109,4 +109,4 @@ Prompt source: https://x.com/D_studioproject/status/2130327548676685941
 
 Original media, prompts and post text remain the property of their creators. See [media rights](../MEDIA-RIGHTS.md).
 
-[More HappyWan work on SunoMV →](https://suno.bi/features/happy-wan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
+[More HappyWan work on SunoMV →](https://suno.bi/prompts/happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-videos)
