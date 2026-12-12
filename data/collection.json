@@ -7,7 +7,7 @@
   "description": "A curated collection of videos made with HappyWan (Alibaba's 45-second, up-to-70-reference video model) and shared on X — one-take long shots, short films, anime, music and dance, multilingual dialogue, multi-reference workflows and same-prompt model comparisons — with original files, creator credits and verbatim public prompts. To turn your own song into a music video with HappyWan, open SunoMV.",
   "descriptionZh": "收集 X 上用 HappyWan（阿里的 45 秒直出、最多 70 路参考的视频模型）做出的视频作品：一镜到底长镜头、短片、动画、音乐与舞蹈、多语言对白、多参考工作流，以及同提示词的模型对比；附原视频文件、创作者署名和公开的原文提示词。想用 HappyWan 把自己的歌做成 MV，可以直接在 SunoMV 开拍。",
   "model": "HappyWan",
-  "collectedOn": "2026-12-11",
+  "collectedOn": "2026-12-12",
   "publicationCutoffUtc": "2026-12-07T15:00:00Z",
   "maxDurationSeconds": 60,
   "topics": [
@@ -79,6 +79,11 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-12",
+      "en": "+13 videos (62 → 75), including three with full prompts: an EDM-festival monster, a ringworld alien against drones, and a fire-monk vs ice-monk duel.",
+      "zh": "新增 13 条（62 → 75），其中 3 条附完整提示词：电音节怪物、环形世界小外星生物对无人机群、火僧对冰僧。"
+    },
     {
       "date": "2026-12-11",
       "en": "+20 videos (42 → 62), including a one-take Butterfly Lovers with its full prompt and eight same-prompt comparisons.",
@@ -1237,6 +1242,252 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2130866135130398966-video.mp4",
       "durationSeconds": 31.08,
       "note": "Clip from the author's HappyWan vs Seedance 2.5 test thread."
+    },
+    {
+      "id": "nxrskyz-910750",
+      "title": "A koala in a neon cyberpunk alley, 45 seconds in one prompt",
+      "titleZh": "霓虹赛博小巷里的考拉，45 秒一条提示词直出",
+      "category": "film",
+      "author": {
+        "name": "NXR | 天枢",
+        "handle": "nxrskyz",
+        "url": "https://x.com/nxrskyz"
+      },
+      "sourceUrl": "https://x.com/nxrskyz/status/2131215305271910750",
+      "publishedAt": "2026-12-11T02:31:39Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131215305271910750-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131215305271910750-video.mp4",
+      "durationSeconds": 45.05,
+      "note": "References made with GPT Image 2.6; the author used the Muse extension for control, per the post."
+    },
+    {
+      "id": "evaglitchai-967172",
+      "title": "Anime heroine charging an armored army, 45-second test",
+      "titleZh": "动漫女战士冲向铠甲大军，45 秒实测",
+      "category": "anime",
+      "author": {
+        "name": "E-Va 💜💚",
+        "handle": "EvaGlitchAI",
+        "url": "https://x.com/EvaGlitchAI"
+      },
+      "sourceUrl": "https://x.com/EvaGlitchAI/status/2131229146730967172",
+      "publishedAt": "2026-12-11T03:26:39Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131229146730967172-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131229146730967172-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "A quick 45-second test; the author reports about 20% of the credit cost of Seedance 2.5."
+    },
+    {
+      "id": "teammatetv016-787534",
+      "title": "Lighting a candle and blowing it out, HappyWan vs Seedance 2.5",
+      "titleZh": "点蜡烛再吹灭，HappyWan 对比 Seedance 2.5",
+      "category": "comparison",
+      "author": {
+        "name": "Teammate TV",
+        "handle": "TeammateTV016",
+        "url": "https://x.com/TeammateTV016"
+      },
+      "sourceUrl": "https://x.com/TeammateTV016/status/2131209060137787534",
+      "publishedAt": "2026-12-11T02:06:50Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131209060137787534-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131209060137787534-video.mp4",
+      "durationSeconds": 10.04,
+      "note": "Same 10-second prompt; top is HappyWan, bottom is Seedance 2.5."
+    },
+    {
+      "id": "oggii-0-566322",
+      "title": "Gravity-bending superhero battle, 45 seconds in one generation",
+      "titleZh": "操控重力的超级英雄大战，45 秒一次生成",
+      "category": "film",
+      "author": {
+        "name": "Oogie",
+        "handle": "oggii_0",
+        "url": "https://x.com/oggii_0"
+      },
+      "sourceUrl": "https://x.com/oggii_0/status/2131288103046566322",
+      "publishedAt": "2026-12-11T07:20:55Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131288103046566322-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131288103046566322-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "45 seconds from one prompt, per the author."
+    },
+    {
+      "id": "goodmanprotocol-076714",
+      "title": "A tiny electric alien against a swarm of drones on a ringworld",
+      "titleZh": "环形世界里，会放电的小外星生物对抗无人机群",
+      "category": "film",
+      "author": {
+        "name": "Saul Goodman",
+        "handle": "Goodmanprotocol",
+        "url": "https://x.com/Goodmanprotocol"
+      },
+      "sourceUrl": "https://x.com/Goodmanprotocol/status/2131279873218076714",
+      "publishedAt": "2026-12-11T06:48:13Z",
+      "prompt": "Create a 15-second cinematic sci-fi action sequence featuring an original, small, bright-yellow alien creature with glowing electric markings on a futuristic ringworld.\n\n0–5s: The creature discovers an approaching group of futuristic robotic drones. Blue electrical energy begins glowing around its body.\n\n5–10s: It releases spectacular waves of electricity, creating glowing energy arcs that disable the surrounding drones.\n\n10–15s: A brilliant electrical pulse expands across the battlefield, illuminating the futuristic landscape. End with the creature standing heroically as glowing sparks fade.\n\nSTYLE: Premium sci-fi animation, cinematic camera movements, spectacular energy effects, dramatic lighting, fluid motion, detailed environments, immersive sound design. Original character design, no existing franchise references, no logos.",
+      "promptSourceUrl": "https://x.com/Goodmanprotocol/status/2131279873218076714",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131279873218076714-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131279873218076714-video.mp4",
+      "durationSeconds": 15.04,
+      "note": "Posted as HappyWan Prime; the prompt is in the author's own post."
+    },
+    {
+      "id": "nijokestu-434953",
+      "title": "A fictional headphone ad: from city chaos to silence",
+      "titleZh": "虚构耳机广告：从都市喧嚣到一片寂静",
+      "category": "film",
+      "author": {
+        "name": "Ace",
+        "handle": "nijokestu",
+        "url": "https://x.com/nijokestu"
+      },
+      "sourceUrl": "https://x.com/nijokestu/status/2131339932614434953",
+      "publishedAt": "2026-12-11T10:46:52Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131339932614434953-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131339932614434953-video.mp4",
+      "durationSeconds": 39.88,
+      "note": "A fictional product ad, per the author; made with HappyWan."
+    },
+    {
+      "id": "tanzeel617919-556559",
+      "title": "A monster crashes an EDM festival, with the full prompt",
+      "titleZh": "电音节上冒出巨型怪物，附完整提示词",
+      "category": "film",
+      "author": {
+        "name": "Blitzer",
+        "handle": "tanzeel617919",
+        "url": "https://x.com/tanzeel617919"
+      },
+      "sourceUrl": "https://x.com/tanzeel617919/status/2131399728663556559",
+      "publishedAt": "2026-12-11T14:44:29Z",
+      "prompt": "Create a 15-second ultra-realistic cinematic sci-fi action sequence set at a massive outdoor EDM music festival at night.\n\nScene 1 (0–3 seconds): Establish a crowded electronic music festival with thousands of people, colorful laser lights, massive LED screens, smoke effects and powerful concert lighting. A mysterious young female warrior with long red-and-blue hair, wearing a stylish black futuristic outfit, stands calmly among the crowd.\n\nScene 2 (3–6 seconds): Suddenly, enormous terrifying alien insect-like monsters emerge behind the festival stage. Their gigantic mechanical-looking legs and claws create chaos. People panic and run in every direction. The woman remains completely calm.\n\nScene 3 (6–9 seconds): Cinematic close-up of the woman as her eyes begin glowing bright electric blue. Powerful white-blue electrical energy spreads across her arms and body. A translucent energy shield forms around her. Her hair moves dramatically in the wind.\n\nScene 4 (9–12 seconds): She extends one hand toward the attacking monster and unleashes an enormous concentrated blue-white energy blast. The explosion illuminates the entire festival, sending the monster backward. Add realistic smoke, flying debris, sparks and cinematic camera movement.\n\nScene 5 (12–15 seconds): The monster lies defeated in the smoky festival grounds. The woman casually lowers her hand, turns around and walks away confidently, holding her phone, completely unbothered by the destruction. End with a cinematic wide shot.\n\nVisual direction: Photorealistic CGI, Hollywood blockbuster quality, highly detailed character design, consistent facial identity and outfit throughout, realistic physics, dramatic lighting, volumetric smoke, dynamic camera movement, detailed environment, spectacular VFX, sharp focus, cinematic color grading, seamless transitions, 4K quality.\n\nImportant: Maintain the same female character, hairstyle, outfit and facial features in every shot. Make the action fluid and believable. No unwanted character transformations, no random cuts, no text, no subtitles, no watermark.",
+      "promptSourceUrl": "https://x.com/tanzeel617919/status/2131399728663556559",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131399728663556559-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131399728663556559-video.mp4",
+      "durationSeconds": 15.04,
+      "note": "15-second prompt; the prompt is in the author's own post."
+    },
+    {
+      "id": "charaspowerai-948391",
+      "title": "Samurai duels from a battlefield to a snow ridge, 46 seconds",
+      "titleZh": "从战场到雪岭的武士对决，46 秒",
+      "category": "film",
+      "author": {
+        "name": "Pierrick Chevallier | IA",
+        "handle": "CharaspowerAI",
+        "url": "https://x.com/CharaspowerAI"
+      },
+      "sourceUrl": "https://x.com/CharaspowerAI/status/2131418864843948391",
+      "publishedAt": "2026-12-11T16:00:31Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131418864843948391-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131418864843948391-video.mp4",
+      "durationSeconds": 46.32,
+      "note": "Long multi-scene prompt test, per the author."
+    },
+    {
+      "id": "charaspowerai-272685",
+      "title": "A tense peephole thriller in a dim apartment, 45 seconds",
+      "titleZh": "昏暗公寓里的猫眼惊悚片，45 秒",
+      "category": "film",
+      "author": {
+        "name": "Pierrick Chevallier | IA",
+        "handle": "CharaspowerAI",
+        "url": "https://x.com/CharaspowerAI"
+      },
+      "sourceUrl": "https://x.com/CharaspowerAI/status/2131464073141272685",
+      "publishedAt": "2026-12-11T19:00:10Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131464073141272685-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131464073141272685-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "Camera-movement test, per the author."
+    },
+    {
+      "id": "ludoviccreator-475831",
+      "title": "Fire monk vs ice monk above a neon megacity, with the full prompt",
+      "titleZh": "霓虹都市上空的火僧对冰僧，附完整提示词",
+      "category": "film",
+      "author": {
+        "name": "LudovicCreator",
+        "handle": "LudovicCreator",
+        "url": "https://x.com/LudovicCreator"
+      },
+      "sourceUrl": "https://x.com/LudovicCreator/status/2131464209464475831",
+      "publishedAt": "2026-12-11T19:00:42Z",
+      "prompt": "[Global Setting] 45-second cinematic action sequence, 16:9, 4K, photoreal, high-end martial arts film choreography with spectacular energy VFX. Futuristic Shaolin: an ancient stone temple courtyard on top of a mountain, surrounded by the neon skyline of a vast cyberpunk megacity at night. Light rain, wet stone reflecting neon, floating holographic paper lanterns, cherry blossom petals drifting. Multiple shots with cuts, like a real fight scene. No dialogue, no text on screen.\n\n[Characters]\nMONK OF THE SUN: a young man with a shaved head, warm brown skin, a calm focused face, wearing flowing saffron and orange robes with one bare shoulder, and a sleek golden cybernetic right arm with glowing amber circuitry. His powers are golden fire and light.\nMONK OF THE MOON: a young woman with a long black braid, pale skin, sharp eyes, wearing tight indigo and black robes with silver trims, and a thin glowing blue line of circuitry running from her temple down her neck. Her powers are blue water, ice and wind.\nThe two always keep their own colors, costumes and powers: gold and fire for him, blue and ice for her. Never mixed.\n\n[Spatial layout, fixed] The fight takes place in a large circular stone courtyard with a carved stone dragon statue at the north end, a huge bronze bell hanging under a pagoda roof on the east side, and a low stone wall on the west side overlooking the glowing city far below. The Monk of the Sun starts on the left, the Monk of the Moon on the right.\n\n[0–5s] Wide shot: the two monks face each other across the rainy courtyard, the neon city glowing far below. They bow slowly to each other. Petals and raindrops hang in the air. Silence.\n\n[5–10s] Close-ups: his golden arm ignites with amber light, flames crawling along the circuitry. Her eyes glow blue and the rain around her freezes into floating ice needles. Then both explode forward and meet in the center with a fast exchange of strikes, blocks and kicks, every impact sending a shockwave ring through the rain.\n\n[10–16s] Tracking shot circling around them as they fight: a blur of precise Shaolin kung fu, palm strikes, spinning kicks, sweeps, each blow leaving trails of golden fire or blue frost in the air. She leaps into a spinning aerial kick; he blocks with his cybernetic arm in a burst of sparks.\n\n[16–21s] Bullet time: the camera slows almost to a stop and orbits around them mid-air, raindrops frozen, a ring of fire and a ring of ice colliding between them, petals suspended. Then real speed returns with a thunderous impact that throws them apart.\n\n[21–26s] She lands near the stone wall, draws a glowing blue circle of abstract geometric glyphs in the air with both hands, and unleashes a spiraling dragon of water and ice that roars across the courtyard. He plants his feet, draws a golden circle of glyphs and answers with a spinning dragon of fire. The two dragons crash into each other in a massive explosion of steam and light.\n\n[26–32s] Through the steam, he runs straight up the side of the stone dragon statue and dives down with a flaming flying kick. She slides under it on the wet stone, spins and freezes the ground beneath him. He slips, flips backward and lands on one knee as the giant bronze bell behind him rings from the shockwave.\n\n[32–38s] Both rise into the air, levitating above the courtyard among the floating lanterns. They exchange lightning-fast strikes in mid-air, golden and blue energy flaring with every hit, the neon city spinning below them. The rain swirls around them in a vortex.\n\n[38–43s] Final clash: they each launch a beam of pure energy, his golden, hers blue, meeting in the center. The two beams push against each other, the stones of the courtyard cracking and lifting, the petals and rain blown outward. The colors mix into a blinding white light.\n\n[43–45s] The light fades. Silence. Both monks stand facing each other again in the center of the courtyard, breathing hard, unharmed, soaked in rain. They slowly bow to each other with respect. Hold.\n\n[Camera] Dynamic cinematic coverage: wide establishing shots, fast tracking shots, orbiting shots, low angles, slow motion and bullet time, crisp action editing with clear geography. Every hit is readable. Rain, sparks and petals catch the neon and energy light.\n\n[Audio] Heavy rain, distant city hum, the sharp rustle of robes, fast impacts and blocks, the crackle of fire and the hiss of ice, deep shockwave booms, the roar of the two elemental dragons, the low echo of the bronze bell, a powerful modern score mixing traditional Chinese drums and erhu with deep electronic bass, then silence and falling rain.\n\n[Consistency] Same two monks, same costumes, same colors and powers throughout. Clean anatomy, five fingers on each hand, no extra limbs. Same courtyard layout. The glyphs are abstract shapes, never letters or readable text.\n2/2",
+      "promptSourceUrl": "https://x.com/LudovicCreator/status/2131464232201838889",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131464209464475831-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131464209464475831-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "45 seconds, 10 shots, 2 characters in one generation. The prompt is in the author's own first reply (2 parts), which promptSourceUrl points to."
+    },
+    {
+      "id": "yaya90n5-071402",
+      "title": "Library-committee girls playing shiritori on a rooftop",
+      "titleZh": "屋顶上玩接龙的图书委员女生们",
+      "category": "anime",
+      "author": {
+        "name": "yaya",
+        "handle": "yaya90n5",
+        "url": "https://x.com/yaya90n5"
+      },
+      "sourceUrl": "https://x.com/yaya90n5/status/2131536564065071402",
+      "publishedAt": "2026-12-11T23:48:13Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131536564065071402-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131536564065071402-video.mp4",
+      "durationSeconds": 30.04
+    },
+    {
+      "id": "chengzilhy-274508",
+      "title": "A black dragon rider against an undead army in a thunderstorm",
+      "titleZh": "雷暴中黑龙骑士对抗亡灵大军",
+      "category": "film",
+      "author": {
+        "name": "小宇Chengzi",
+        "handle": "Chengzilhy",
+        "url": "https://x.com/Chengzilhy"
+      },
+      "sourceUrl": "https://x.com/Chengzilhy/status/2131554868452274508",
+      "publishedAt": "2026-12-12T01:00:57Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131554868452274508-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131554868452274508-video.mp4",
+      "durationSeconds": 40.08,
+      "note": "The author credits \"GPT-6.3 Astra + HappyWan\"; 40 seconds in a single generation."
+    },
+    {
+      "id": "imvn-noir-742485",
+      "title": "A kaiju-and-mecha battle, Kling 4.5 preview vs HappyWan",
+      "titleZh": "怪兽与机甲大战，Kling 4.5 预览版对比 HappyWan",
+      "category": "comparison",
+      "author": {
+        "name": "Noir Imvn",
+        "handle": "imvn_noir",
+        "url": "https://x.com/imvn_noir"
+      },
+      "sourceUrl": "https://x.com/imvn_noir/status/2131397105478742485",
+      "publishedAt": "2026-12-11T14:34:04Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131397105478742485-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131397105478742485-video.mp4",
+      "durationSeconds": 45.07,
+      "note": "Title as labeled by the author; the other model is \"Kling 4.5 preview\"."
     }
   ]
 }
