@@ -7,7 +7,7 @@
   "description": "A curated collection of videos made with HappyWan (Alibaba's 45-second, up-to-70-reference video model) and shared on X — one-take long shots, short films, anime, music and dance, multilingual dialogue, multi-reference workflows and same-prompt model comparisons — with original files, creator credits and verbatim public prompts. To turn your own song into a music video with HappyWan, open SunoMV.",
   "descriptionZh": "收集 X 上用 HappyWan（阿里的 45 秒直出、最多 70 路参考的视频模型）做出的视频作品：一镜到底长镜头、短片、动画、音乐与舞蹈、多语言对白、多参考工作流，以及同提示词的模型对比；附原视频文件、创作者署名和公开的原文提示词。想用 HappyWan 把自己的歌做成 MV，可以直接在 SunoMV 开拍。",
   "model": "HappyWan",
-  "collectedOn": "2026-12-12",
+  "collectedOn": "2026-12-13",
   "publicationCutoffUtc": "2026-12-07T15:00:00Z",
   "maxDurationSeconds": 60,
   "topics": [
@@ -79,6 +79,11 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-13",
+      "en": "Added 9 videos, bringing the collection to 84. See [aimikoda's armored character assembly](prompts/aimikoda-443284.md) with the full prompt, or watch the [Suno and HappyWan music video](prompts/humeyraptk-427807.md).",
+      "zh": "新增 9 条视频，合集共 84 条。可看[aimikoda 的铠甲角色组装](prompts/aimikoda-443284.md)（附完整提示词），或[用 Suno 和 HappyWan 做的 MV](prompts/humeyraptk-427807.md)。"
+    },
     {
       "date": "2026-12-12",
       "en": "+13 videos (62 → 75), including three with full prompts: an EDM-festival monster, a ringworld alien against drones, and a fire-monk vs ice-monk duel.",
@@ -1488,6 +1493,172 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131397105478742485-video.mp4",
       "durationSeconds": 45.07,
       "note": "Title as labeled by the author; the other model is \"Kling 4.5 preview\"."
+    },
+    {
+      "id": "strength04-x-019631",
+      "title": "Santa invites a child aboard a magical Christmas train",
+      "titleZh": "圣诞老人邀请小朋友登上魔法圣诞列车",
+      "category": "film",
+      "author": {
+        "name": "M-studioAi",
+        "handle": "Strength04_X",
+        "url": "https://x.com/Strength04_X"
+      },
+      "sourceUrl": "https://x.com/Strength04_X/status/2131728452219019631",
+      "publishedAt": "2026-12-12T12:30:43Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131728452219019631-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131728452219019631-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "yaya90n5-441945",
+      "title": "A gyaru-style girl does the library committee girl's makeup",
+      "titleZh": "辣妹给图书委员女孩化妆的动画",
+      "category": "anime",
+      "author": {
+        "name": "yaya",
+        "handle": "yaya90n5",
+        "url": "https://x.com/yaya90n5"
+      },
+      "sourceUrl": "https://x.com/yaya90n5/status/2131873015340441945",
+      "publishedAt": "2026-12-12T22:05:09Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131873015340441945-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131873015340441945-video.mp4",
+      "durationSeconds": 28.29
+    },
+    {
+      "id": "humeyraptk-427807",
+      "title": "\"Easy Does It\": a music video made with Suno and HappyWan",
+      "titleZh": "《Easy Does It》：用 Suno 和 HappyWan 做的 MV",
+      "category": "music",
+      "author": {
+        "name": "Humeyra",
+        "handle": "humeyraptk",
+        "url": "https://x.com/humeyraptk"
+      },
+      "sourceUrl": "https://x.com/humeyraptk/status/2131580141864427807",
+      "publishedAt": "2026-12-12T02:41:23Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131580141864427807-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131580141864427807-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "The creator credits Suno for the song and HappyWan on fal for the picture."
+    },
+    {
+      "id": "ludoviccreator-602376",
+      "title": "A checkpoint story: a warden takes two air filters and gives one back",
+      "titleZh": "检查站的故事：守卫拿走两个滤芯又还回一个",
+      "category": "film",
+      "author": {
+        "name": "LudovicCreator",
+        "handle": "LudovicCreator",
+        "url": "https://x.com/LudovicCreator"
+      },
+      "sourceUrl": "https://x.com/LudovicCreator/status/2131683022407602376",
+      "publishedAt": "2026-12-12T09:30:11Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131683022407602376-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131683022407602376-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "anvilaiart-826478",
+      "title": "A sassy rabbit dealer at a casino blackjack table",
+      "titleZh": "赌场二十一点牌桌上的傲娇兔荷官",
+      "category": "film",
+      "author": {
+        "name": "Anvil",
+        "handle": "AnvilAIArt",
+        "url": "https://x.com/AnvilAIArt"
+      },
+      "sourceUrl": "https://x.com/AnvilAIArt/status/2131806218498826478",
+      "publishedAt": "2026-12-12T17:39:44Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131806218498826478-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131806218498826478-video.mp4",
+      "durationSeconds": 10.04
+    },
+    {
+      "id": "aziz4ai-891550",
+      "title": "A rain-soaked street fight made with GPT-6.3 Astra, Runway MCP and HappyWan",
+      "titleZh": "GPT-6.3 Astra 调用 Runway MCP 与 HappyWan 做的雨夜格斗",
+      "category": "film",
+      "author": {
+        "name": "AZIZ | AI 🇸🇦",
+        "handle": "aziz4ai",
+        "url": "https://x.com/aziz4ai"
+      },
+      "sourceUrl": "https://x.com/aziz4ai/status/2131841738293891550",
+      "publishedAt": "2026-12-12T20:00:52Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131841738293891550-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131841738293891550-video.mp4",
+      "durationSeconds": 45.04,
+      "note": "The creator says GPT-6.3 Astra drove Runway MCP, with HappyWan as the video model."
+    },
+    {
+      "id": "bennash-694848",
+      "title": "\"Roots in Rhythm\": a dance in patchwork fabric and folk-art worlds",
+      "titleZh": "《Roots in Rhythm》：拼布与民间工艺世界里的舞蹈",
+      "category": "music",
+      "author": {
+        "name": "Ben Nash",
+        "handle": "bennash",
+        "url": "https://x.com/bennash"
+      },
+      "sourceUrl": "https://x.com/bennash/status/2131903299288694848",
+      "publishedAt": "2026-12-13T00:05:30Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131903299288694848-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131903299288694848-video.mp4",
+      "durationSeconds": 45.04
+    },
+    {
+      "id": "umesh-ai-689662",
+      "title": "A tennis player running through thick fog, image-to-video",
+      "titleZh": "浓雾中奔跑的网球手，图生视频",
+      "category": "film",
+      "author": {
+        "name": "Umesh",
+        "handle": "umesh_ai",
+        "url": "https://x.com/umesh_ai"
+      },
+      "sourceUrl": "https://x.com/umesh_ai/status/2131696718433689662",
+      "publishedAt": "2026-12-12T10:24:37Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131696718433689662-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131696718433689662-video.mp4",
+      "durationSeconds": 15.04,
+      "note": "Image-to-video on Runway from a Midjourney still; the creator posted the prompt in a reply, which is not reproduced here."
+    },
+    {
+      "id": "aimikoda-443284",
+      "title": "An armored character assembles in an explosive 3D sequence",
+      "titleZh": "铠甲角色在三维空间里爆炸式组装成型",
+      "category": "anime",
+      "author": {
+        "name": "Kōda",
+        "handle": "aimikoda",
+        "url": "https://x.com/aimikoda"
+      },
+      "sourceUrl": "https://x.com/aimikoda/status/2131835172991443284",
+      "publishedAt": "2026-12-12T19:34:47Z",
+      "prompt": "Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.\n\nCreate an explosive cinematic character assembly sequence in a seamless, minimal three-dimensional space.\n\nThe character begins wearing only a simple, fitted, opaque base garment. All outer clothing, armor, footwear and accessories are initially absent.\n\nCostume and armor components enter from outside the frame at tremendous velocity, violently colliding with their corresponding body regions and instantly locking into their exact final positions. Every attachment must feel like a powerful physical collision, never a gentle placement or floating magical transformation.\n\nMake IMPACT the central principle of the entire sequence.\n\nEvery collision transfers visible kinetic energy into the character's body. A chest component slams into place and drives the torso backward. A shoulder plate strikes and violently rotates the upper body. A forearm component impacts and redirects the entire arm. Leg armor hits with enough force to disrupt the character's stance, forcing an immediate corrective step. Heavy components produce stronger full-body recoil.\n\nThe character actively absorbs, redirects and exploits these forces. Each impact becomes the beginning of the next physical movement. Sudden recoils transform into aggressive body turns, explosive steps, sharp gestures, powerful stomps and dramatic changes in posture. The character appears exceptionally powerful, maintaining control despite the tremendous incoming momentum.\n\nUse sharp acceleration, abrupt physical stops, forceful directional changes, exaggerated follow-through and explosive recovery movements. Avoid soft, graceful or overly smooth choreography. Every movement must have weight, intention and aggression.\n\nThe camera behaves as if physically affected by the same kinetic forces. Race alongside incoming armor components at extreme speed. Follow their trajectories directly into the collision. At the exact moment of contact, execute a violent impact jolt, abrupt camera roll, instantaneous perspective shift or explosive recoil.\n\nImmediately recover from each impact through aggressive reframing, high-speed counter-orbits, worm's-eye rises, overhead dives, crash zooms, rapid pullbacks and tight corkscrew trajectories. Camera impacts must be brief, directional and precisely synchronized with physical collisions, never continuous random shaking.\n\nUse extreme close-ups of components approaching the body at tremendous speed, followed by violent attachment and immediate full-body reveals that communicate the resulting force. Skim across armor surfaces, whip around rotating limbs and aggressively change elevation as the character absorbs incoming impacts.\n\nEvery collision produces a distinct audiovisual impact signature: single-frame impact accents, directional shockwaves, compressed air bursts, material-appropriate sparks, sharp motion smears, secondary vibration, metallic resonance and deep percussive sound effects.\n\nHard armor components slam together with thunderous mechanical impacts. Flexible costume sections strike, violently unfurl, wrap around the body and snap tight. Straps whip into position. Buckles close with explosive precision. Fabric and hair react to every sudden acceleration and collision.\n\nProgressively escalate from individual heavy impacts to rapid combinations of simultaneous attachments. Components arrive from opposing directions, striking different body regions in rapid succession. The character is driven through a continuous chain of forceful rotations, recoils, recoveries and powerful poses.\n\nNever allow the character to stand passively while components attach. The entire assembly must feel like a physical struggle against tremendous kinetic forces that the character gradually transforms into absolute control.\n\nEvery attached component remains securely integrated into the final costume. Preserve exact design, placement, proportions and materials. Impacts never injure the character or damage the costume.\n\nBuild toward a relentless final barrage. The remaining components converge at extreme velocity from multiple directions, producing a rapid chain of increasingly powerful collisions. The character absorbs the accumulated momentum through an explosive full-body rotation.\n\nThe final major armor component strikes with the strongest impact of the entire sequence. The character forcefully plants their feet, releasing a massive directional shockwave as the camera violently recoils, dives toward ground level and accelerates into a dramatic low-angle counter-orbit.\n\nIf the reference includes a weapon, it arrives at extreme velocity. The character catches it with a powerful physical recoil that transitions directly into the final pose.\n\nFinish with an overwhelming power pose. Strong grounded stance, commanding silhouette, intense expression and direct eye contact. The camera slams into its final hero composition with a sharp, decisive stop. Residual vibration, drifting particles and settling fabric communicate the tremendous energy of the completed transformation.\n\nOne continuous, uninterrupted 45-second shot. Explosive physical choreography, aggressive impact-driven camera movement, extreme kinetic energy, heavy collision dynamics, precise audiovisual synchronization and relentless escalation.\n\nNo cuts, no slow motion, no gentle attachments, no floating assembly, no passive mannequin behavior, no magical materialization, no teleportation, no continuous random camera shake, no costume damage, no injuries, no duplicated components, no broken anatomy, no redesign, no text, no logos and no background music.",
+      "promptSourceUrl": "https://x.com/aimikoda/status/2131835172991443284",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131835172991443284-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/happywan/2131835172991443284-video.mp4",
+      "durationSeconds": 20.05,
+      "note": "Prompt copied verbatim from the post. The creator says it works best with armored characters and a character reference image."
     }
   ]
 }
